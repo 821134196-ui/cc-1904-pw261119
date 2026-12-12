@@ -1,0 +1,125 @@
+DIGEST a4364e9fe7103a0f234eae0141b4fd03
+FExtract
+R691:704 Coq.extraction.ExtrOcamlBasic <> <> lib
+R706:720 Coq.extraction.ExtrOcamlNatInt <> <> lib
+R738:742 Model <> <> lib
+R1206:1209 Base <> Node ind
+def 1943:1955 <> initial_state
+R1959:1963 Model <> State rec
+R1970:1976 Model <> mkState constr
+R1988:1994 Model <> zero_vc def
+R2007:2013 Model <> zero_vc def
+R2016:2018 Coq.Init.Datatypes <> nil constr
+R2020:2022 Coq.Init.Datatypes <> nil constr
+def 2037:2047 <> event_write
+R2054:2058 Model <> State rec
+binder 2050:2050 <> s:1
+R2066:2069 Base <> Node ind
+binder 2062:2062 <> i:2
+R2074:2078 Model <> State rec
+R2083:2090 Model <> do_write def
+R2092:2092 Extract <> s:1 var
+R2094:2094 Extract <> i:2 var
+def 2108:2117 <> event_beat
+R2125:2129 Model <> State rec
+binder 2121:2121 <> s:3
+R2139:2142 Base <> Node ind
+binder 2133:2133 <> i:4
+binder 2135:2135 <> j:5
+R2147:2151 Model <> State rec
+R2156:2162 Model <> do_beat def
+R2164:2164 Extract <> s:3 var
+R2166:2166 Extract <> i:4 var
+R2168:2168 Extract <> j:5 var
+def 2182:2191 <> event_open
+R2199:2203 Model <> State rec
+binder 2195:2195 <> s:6
+R2211:2214 Base <> Node ind
+binder 2207:2207 <> i:7
+R2219:2223 Model <> State rec
+R2228:2234 Model <> do_open def
+R2236:2236 Extract <> s:6 var
+R2238:2238 Extract <> i:7 var
+def 2252:2262 <> event_close
+R2269:2273 Model <> State rec
+binder 2265:2265 <> s:8
+R2278:2282 Model <> State rec
+R2287:2294 Model <> do_close def
+R2296:2296 Extract <> s:8 var
+def 2310:2322 <> event_gc_safe
+R2329:2333 Model <> State rec
+binder 2325:2325 <> s:9
+R2338:2342 Model <> State rec
+R2347:2353 Model <> gc_safe def
+R2355:2355 Extract <> s:9 var
+def 2369:2382 <> event_gc_buggy
+R2389:2393 Model <> State rec
+binder 2385:2385 <> s:10
+R2403:2406 Coq.Init.Datatypes <> list ind
+R2408:2411 Base <> Node ind
+binder 2397:2399 <> obs:11
+R2416:2420 Model <> State rec
+R2427:2434 Model <> gc_buggy def
+R2436:2436 Extract <> s:10 var
+R2438:2440 Extract <> obs:11 var
+def 2455:2463 <> state_log
+R2471:2475 Model <> State rec
+binder 2467:2467 <> s:12
+R2480:2483 Coq.Init.Datatypes <> list ind
+R2485:2486 Base <> VC def
+R2491:2493 Model <> log proj
+R2495:2495 Extract <> s:12 var
+def 2509:2518 <> state_pins
+R2525:2529 Model <> State rec
+binder 2521:2521 <> s:13
+R2534:2537 Coq.Init.Datatypes <> list ind
+R2539:2540 Base <> VC def
+R2545:2548 Model <> pins proj
+R2550:2550 Extract <> s:13 var
+def 2564:2571 <> reads_of
+R2580:2584 Model <> State rec
+binder 2576:2576 <> s:14
+R2592:2593 Base <> VC def
+binder 2588:2588 <> p:15
+R2598:2601 Coq.Init.Datatypes <> list ind
+R2603:2604 Base <> VC def
+R2609:2616 Model <> read_set def
+R2618:2618 Extract <> s:14 var
+R2620:2620 Extract <> p:15 var
+def 2634:2638 <> fresh
+R2650:2654 Model <> State rec
+binder 2646:2646 <> s:16
+R2659:2662 Coq.Init.Datatypes <> bool ind
+R2667:2676 Model <> fresh_bool def
+R2678:2678 Extract <> s:16 var
+def 2766:2776 <> apply_event
+R2783:2787 Model <> State rec
+binder 2779:2779 <> s:17
+R2795:2799 Model <> Event ind
+binder 2791:2791 <> e:18
+R2804:2808 Model <> State rec
+R2813:2816 Model <> step def
+R2818:2818 Extract <> s:17 var
+R2820:2820 Extract <> e:18 var
+def 2911:2918 <> ce_state
+R2922:2926 Model <> State rec
+R2931:2950 Model Counterexample s_bug def
+def 2964:2976 <> ce_responders
+R2980:2983 Coq.Init.Datatypes <> list ind
+R2985:2988 Base <> Node ind
+R2993:3017 Model Counterexample responders def
+def 3031:3035 <> ce_w2
+R3039:3040 Base <> VC def
+R3045:3061 Model Counterexample w2 def
+def 3076:3089 <> pin_omit_state
+R3093:3097 Model <> State rec
+R3102:3118 Model PinOmission s_pin def
+def 3132:3143 <> pin_omit_pin
+R3147:3148 Base <> VC def
+R3153:3165 Model PinOmission p def
+def 3179:3189 <> pin_omit_w1
+R3193:3194 Base <> VC def
+R3199:3212 Model PinOmission w1 def
+def 3226:3236 <> pin_omit_w4
+R3240:3241 Base <> VC def
+R3246:3259 Model PinOmission w4 def

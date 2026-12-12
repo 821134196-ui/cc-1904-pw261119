@@ -1,0 +1,551 @@
+DIGEST 4927d51be16dd3ba4faec25980e5a4b3
+FBase
+R359:363 Coq.Arith.Arith <> <> lib
+R365:367 Coq.micromega.Lia <> <> lib
+R369:372 Coq.Lists.List <> <> lib
+R374:377 Coq.Bool.Bool <> <> lib
+R387:399 Coq.Lists.List ListNotations <> mod
+ind 441:444 <> Node
+constr 456:457 <> N0
+constr 461:462 <> N1
+constr 466:467 <> N2
+def 482:492 <> node_eq_dec
+R510:513 Base <> Node ind
+binder 504:504 <> a:3
+binder 506:506 <> b:4
+R517:517 Coq.Init.Specif <> ::type_scope:'{'_x_'}'_'+'_'{'_x_'}' not
+R523:527 Coq.Init.Specif <> ::type_scope:'{'_x_'}'_'+'_'{'_x_'}' not
+R534:534 Coq.Init.Specif <> ::type_scope:'{'_x_'}'_'+'_'{'_x_'}' not
+R519:521 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R518:518 Base <> a:3 var
+R522:522 Base <> b:4 var
+R529:532 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R528:528 Base <> a:3 var
+R533:533 Base <> b:4 var
+prf 577:586 <> node_cases
+R602:605 Base <> Node ind
+binder 598:598 <> i:5
+R615:618 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R610:612 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R609:609 Base <> i:5 var
+R613:614 Base <> N0 constr
+R625:628 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R620:622 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R619:619 Base <> i:5 var
+R623:624 Base <> N1 constr
+R630:632 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R629:629 Base <> i:5 var
+R633:634 Base <> N2 constr
+def 731:732 <> VC
+R748:751 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R744:747 Base <> Node ind
+R752:754 Coq.Init.Datatypes <> nat ind
+def 769:774 <> vc_get
+R781:782 Base <> VC def
+binder 777:777 <> v:6
+R790:793 Base <> Node ind
+binder 786:786 <> i:7
+R798:800 Coq.Init.Datatypes <> nat ind
+R805:805 Base <> v:6 var
+R807:807 Base <> i:7 var
+def 822:827 <> vc_upd
+R834:835 Base <> VC def
+binder 830:830 <> v:8
+R843:846 Base <> Node ind
+binder 839:839 <> i:9
+R854:856 Coq.Init.Datatypes <> nat ind
+binder 850:850 <> x:10
+R861:862 Base <> VC def
+binder 873:873 <> j:11
+R881:891 Base <> node_eq_dec def
+R893:893 Base <> j:11 var
+R895:895 Base <> i:9 var
+R909:909 Base <> v:8 var
+R911:911 Base <> j:11 var
+R902:902 Base <> x:10 var
+prf 921:931 <> vc_upd_same
+binder 942:942 <> v:12
+binder 944:944 <> i:13
+binder 946:946 <> x:14
+R963:965 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R949:954 Base <> vc_upd def
+R956:956 Base <> v:12 var
+R958:958 Base <> i:13 var
+R960:960 Base <> x:14 var
+R962:962 Base <> i:13 var
+R966:966 Base <> x:14 var
+R991:996 Base <> vc_upd def
+R1009:1019 Base <> node_eq_dec def
+R1009:1019 Base <> node_eq_dec def
+prf 1046:1057 <> vc_upd_other
+binder 1068:1068 <> v:15
+binder 1070:1070 <> i:16
+binder 1072:1072 <> j:17
+binder 1074:1074 <> x:18
+R1083:1086 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1078:1081 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R1077:1077 Base <> j:17 var
+R1082:1082 Base <> i:16 var
+R1101:1103 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1087:1092 Base <> vc_upd def
+R1094:1094 Base <> v:15 var
+R1096:1096 Base <> i:16 var
+R1098:1098 Base <> x:18 var
+R1100:1100 Base <> j:17 var
+R1104:1104 Base <> v:15 var
+R1106:1106 Base <> j:17 var
+R1131:1136 Base <> vc_upd def
+R1149:1159 Base <> node_eq_dec def
+R1149:1159 Base <> node_eq_dec def
+def 1232:1236 <> vc_le
+R1245:1246 Base <> VC def
+binder 1239:1239 <> a:19
+binder 1241:1241 <> b:20
+binder 1266:1266 <> i:21
+R1272:1275 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1269:1269 Base <> a:19 var
+R1271:1271 Base <> i:21 var
+R1276:1276 Base <> b:20 var
+R1278:1278 Base <> i:21 var
+def 1292:1296 <> vc_eq
+R1305:1306 Base <> VC def
+binder 1299:1299 <> a:22
+binder 1301:1301 <> b:23
+binder 1326:1326 <> i:24
+R1332:1334 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1329:1329 Base <> a:22 var
+R1331:1331 Base <> i:24 var
+R1335:1335 Base <> b:23 var
+R1337:1337 Base <> i:24 var
+def 1352:1361 <> vc_le_bool
+R1370:1371 Base <> VC def
+binder 1364:1364 <> a:25
+binder 1366:1366 <> b:26
+R1376:1379 Coq.Init.Datatypes <> bool ind
+R1432:1435 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1407:1410 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1386:1392 Coq.Arith.PeanoNat Nat leb def
+R1395:1395 Base <> a:25 var
+R1397:1398 Base <> N0 constr
+R1402:1402 Base <> b:26 var
+R1404:1405 Base <> N0 constr
+R1411:1417 Coq.Arith.PeanoNat Nat leb def
+R1420:1420 Base <> a:25 var
+R1422:1423 Base <> N1 constr
+R1427:1427 Base <> b:26 var
+R1429:1430 Base <> N1 constr
+R1436:1442 Coq.Arith.PeanoNat Nat leb def
+R1445:1445 Base <> a:25 var
+R1447:1448 Base <> N2 constr
+R1452:1452 Base <> b:26 var
+R1454:1455 Base <> N2 constr
+prf 1466:1479 <> vc_le_bool_iff
+binder 1490:1490 <> a:27
+binder 1492:1492 <> b:28
+R1516:1520 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R1509:1511 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1495:1504 Base <> vc_le_bool def
+R1506:1506 Base <> a:27 var
+R1508:1508 Base <> b:28 var
+R1512:1515 Coq.Init.Datatypes <> true constr
+R1521:1525 Base <> vc_le def
+R1527:1527 Base <> a:27 var
+R1529:1529 Base <> b:28 var
+R1576:1585 Base <> vc_le_bool def
+R1604:1616 Coq.Bool.Bool <> andb_true_iff thm
+R1604:1616 Coq.Bool.Bool <> andb_true_iff thm
+R1664:1676 Coq.Bool.Bool <> andb_true_iff thm
+R1664:1676 Coq.Bool.Bool <> andb_true_iff thm
+R1726:1735 Coq.Arith.PeanoNat Nat leb_le thm
+R1726:1735 Coq.Arith.PeanoNat Nat leb_le thm
+R1726:1735 Coq.Arith.PeanoNat Nat leb_le thm
+R1726:1735 Coq.Arith.PeanoNat Nat leb_le thm
+R1776:1785 Base <> node_cases thm
+R1776:1785 Base <> node_cases thm
+R1828:1837 Base <> vc_le_bool def
+R1846:1860 Coq.Init.Datatypes <> andb_true_intro thm
+R1877:1891 Coq.Init.Datatypes <> andb_true_intro thm
+R1915:1924 Coq.Arith.PeanoNat Nat leb_le thm
+R1846:1860 Coq.Init.Datatypes <> andb_true_intro thm
+R1877:1891 Coq.Init.Datatypes <> andb_true_intro thm
+R1915:1924 Coq.Arith.PeanoNat Nat leb_le thm
+R1915:1924 Coq.Arith.PeanoNat Nat leb_le thm
+R1915:1924 Coq.Arith.PeanoNat Nat leb_le thm
+def 1953:1962 <> vc_eq_bool
+R1971:1972 Base <> VC def
+binder 1965:1965 <> a:29
+binder 1967:1967 <> b:30
+R1977:1980 Coq.Init.Datatypes <> bool ind
+R2033:2036 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2008:2011 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1987:1993 Coq.Arith.PeanoNat Nat eqb def
+R1996:1996 Base <> a:29 var
+R1998:1999 Base <> N0 constr
+R2003:2003 Base <> b:30 var
+R2005:2006 Base <> N0 constr
+R2012:2018 Coq.Arith.PeanoNat Nat eqb def
+R2021:2021 Base <> a:29 var
+R2023:2024 Base <> N1 constr
+R2028:2028 Base <> b:30 var
+R2030:2031 Base <> N1 constr
+R2037:2043 Coq.Arith.PeanoNat Nat eqb def
+R2046:2046 Base <> a:29 var
+R2048:2049 Base <> N2 constr
+R2053:2053 Base <> b:30 var
+R2055:2056 Base <> N2 constr
+prf 2067:2080 <> vc_eq_bool_iff
+binder 2091:2091 <> a:31
+binder 2093:2093 <> b:32
+R2117:2121 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R2110:2112 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2096:2105 Base <> vc_eq_bool def
+R2107:2107 Base <> a:31 var
+R2109:2109 Base <> b:32 var
+R2113:2116 Coq.Init.Datatypes <> true constr
+R2122:2126 Base <> vc_eq def
+R2128:2128 Base <> a:31 var
+R2130:2130 Base <> b:32 var
+R2177:2186 Base <> vc_eq_bool def
+R2205:2217 Coq.Bool.Bool <> andb_true_iff thm
+R2205:2217 Coq.Bool.Bool <> andb_true_iff thm
+R2265:2277 Coq.Bool.Bool <> andb_true_iff thm
+R2265:2277 Coq.Bool.Bool <> andb_true_iff thm
+R2327:2336 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2327:2336 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2327:2336 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2327:2336 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2377:2386 Base <> node_cases thm
+R2377:2386 Base <> node_cases thm
+R2429:2438 Base <> vc_eq_bool def
+R2447:2461 Coq.Init.Datatypes <> andb_true_intro thm
+R2478:2492 Coq.Init.Datatypes <> andb_true_intro thm
+R2516:2525 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2447:2461 Coq.Init.Datatypes <> andb_true_intro thm
+R2478:2492 Coq.Init.Datatypes <> andb_true_intro thm
+R2516:2525 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2516:2525 Coq.Arith.PeanoNat Nat eqb_eq thm
+R2516:2525 Coq.Arith.PeanoNat Nat eqb_eq thm
+def 2620:2624 <> vc_lt
+R2633:2634 Base <> VC def
+binder 2627:2627 <> a:33
+binder 2629:2629 <> b:34
+R2656:2659 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R2647:2651 Base <> vc_le def
+R2653:2653 Base <> a:33 var
+R2655:2655 Base <> b:34 var
+R2660:2661 Coq.Init.Logic <> ::type_scope:'~'_x not
+R2662:2666 Base <> vc_eq def
+R2668:2668 Base <> a:33 var
+R2670:2670 Base <> b:34 var
+def 2685:2694 <> vc_lt_bool
+R2703:2704 Base <> VC def
+binder 2697:2697 <> a:35
+binder 2699:2699 <> b:36
+R2709:2712 Coq.Init.Datatypes <> bool ind
+R2733:2736 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2719:2728 Base <> vc_le_bool def
+R2730:2730 Base <> a:35 var
+R2732:2732 Base <> b:36 var
+R2737:2740 Coq.Init.Datatypes <> negb def
+R2743:2752 Base <> vc_eq_bool def
+R2754:2754 Base <> a:35 var
+R2756:2756 Base <> b:36 var
+prf 2767:2780 <> vc_lt_bool_iff
+binder 2791:2791 <> a:37
+binder 2793:2793 <> b:38
+R2817:2821 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R2810:2812 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R2796:2805 Base <> vc_lt_bool def
+R2807:2807 Base <> a:37 var
+R2809:2809 Base <> b:38 var
+R2813:2816 Coq.Init.Datatypes <> true constr
+R2822:2826 Base <> vc_lt def
+R2828:2828 Base <> a:37 var
+R2830:2830 Base <> b:38 var
+R2861:2870 Base <> vc_lt_bool def
+R2873:2877 Base <> vc_lt def
+R2907:2919 Coq.Bool.Bool <> andb_true_iff thm
+R2907:2919 Coq.Bool.Bool <> andb_true_iff thm
+R2967:2980 Base <> vc_le_bool_iff thm
+R2967:2980 Base <> vc_le_bool_iff thm
+R3034:3047 Base <> vc_eq_bool_iff thm
+R3034:3047 Base <> vc_eq_bool_iff thm
+R3115:3127 Coq.Bool.Bool <> andb_true_iff thm
+R3115:3127 Coq.Bool.Bool <> andb_true_iff thm
+R3149:3162 Base <> vc_le_bool_iff thm
+R3149:3162 Base <> vc_le_bool_iff thm
+R3192:3201 Base <> vc_eq_bool def
+R3192:3201 Base <> vc_eq_bool def
+R3256:3269 Base <> vc_eq_bool_iff thm
+R3256:3269 Base <> vc_eq_bool_iff thm
+def 3355:3360 <> vc_max
+R3369:3370 Base <> VC def
+binder 3363:3363 <> a:39
+binder 3365:3365 <> b:40
+R3375:3376 Base <> VC def
+binder 3385:3385 <> i:41
+R3390:3392 Coq.Init.Peano <> max abbrev
+R3395:3395 Base <> a:39 var
+R3397:3397 Base <> i:41 var
+R3401:3401 Base <> b:40 var
+R3403:3403 Base <> i:41 var
+def 3418:3423 <> vc_min
+R3432:3433 Base <> VC def
+binder 3426:3426 <> a:42
+binder 3428:3428 <> b:43
+R3438:3439 Base <> VC def
+binder 3448:3448 <> i:44
+R3453:3455 Coq.Init.Peano <> min abbrev
+R3458:3458 Base <> a:42 var
+R3460:3460 Base <> i:44 var
+R3464:3464 Base <> b:43 var
+R3466:3466 Base <> i:44 var
+prf 3477:3487 <> vc_le_max_l
+binder 3498:3498 <> a:45
+binder 3500:3500 <> b:46
+R3503:3507 Base <> vc_le def
+R3509:3509 Base <> a:45 var
+R3512:3517 Base <> vc_max def
+R3519:3519 Base <> a:45 var
+R3521:3521 Base <> b:46 var
+R3555:3566 Coq.Arith.PeanoNat Nat le_max_l thm
+R3555:3566 Coq.Arith.PeanoNat Nat le_max_l thm
+prf 3580:3590 <> vc_le_max_r
+binder 3601:3601 <> a:47
+binder 3603:3603 <> b:48
+R3606:3610 Base <> vc_le def
+R3612:3612 Base <> b:48 var
+R3615:3620 Base <> vc_max def
+R3622:3622 Base <> a:47 var
+R3624:3624 Base <> b:48 var
+R3658:3669 Coq.Arith.PeanoNat Nat le_max_r thm
+R3658:3669 Coq.Arith.PeanoNat Nat le_max_r thm
+prf 3683:3693 <> vc_min_le_l
+binder 3704:3704 <> a:49
+binder 3706:3706 <> b:50
+R3709:3713 Base <> vc_le def
+R3716:3721 Base <> vc_min def
+R3723:3723 Base <> a:49 var
+R3725:3725 Base <> b:50 var
+R3728:3728 Base <> a:49 var
+R3761:3772 Coq.Arith.PeanoNat Nat le_min_l thm
+R3761:3772 Coq.Arith.PeanoNat Nat le_min_l thm
+prf 3786:3796 <> vc_min_le_r
+binder 3807:3807 <> a:51
+binder 3809:3809 <> b:52
+R3812:3816 Base <> vc_le def
+R3819:3824 Base <> vc_min def
+R3826:3826 Base <> a:51 var
+R3828:3828 Base <> b:52 var
+R3831:3831 Base <> b:52 var
+R3864:3875 Coq.Arith.PeanoNat Nat le_min_r thm
+R3864:3875 Coq.Arith.PeanoNat Nat le_min_r thm
+prf 3890:3899 <> vc_le_refl
+binder 3910:3910 <> a:53
+R3913:3917 Base <> vc_le def
+R3919:3919 Base <> a:53 var
+R3921:3921 Base <> a:53 var
+R3949:3959 Coq.Arith.PeanoNat Nat le_refl thm
+R3949:3959 Coq.Arith.PeanoNat Nat le_refl thm
+prf 3973:3983 <> vc_le_trans
+binder 3994:3994 <> a:54
+binder 3996:3996 <> b:55
+binder 3998:3998 <> c:56
+R4010:4013 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4001:4005 Base <> vc_le def
+R4007:4007 Base <> a:54 var
+R4009:4009 Base <> b:55 var
+R4023:4026 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4014:4018 Base <> vc_le def
+R4020:4020 Base <> b:55 var
+R4022:4022 Base <> c:56 var
+R4027:4031 Base <> vc_le def
+R4033:4033 Base <> a:54 var
+R4035:4035 Base <> c:56 var
+R4073:4084 Coq.Arith.PeanoNat Nat le_trans thm
+R4073:4084 Coq.Arith.PeanoNat Nat le_trans thm
+prf 4115:4127 <> vc_le_antisym
+binder 4138:4138 <> a:57
+binder 4140:4140 <> b:58
+R4152:4155 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4143:4147 Base <> vc_le def
+R4149:4149 Base <> a:57 var
+R4151:4151 Base <> b:58 var
+R4165:4168 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4156:4160 Base <> vc_le def
+R4162:4162 Base <> b:58 var
+R4164:4164 Base <> a:57 var
+R4169:4173 Base <> vc_eq def
+R4175:4175 Base <> a:57 var
+R4177:4177 Base <> b:58 var
+R4213:4227 Coq.Arith.PeanoNat Nat le_antisymm thm
+R4213:4227 Coq.Arith.PeanoNat Nat le_antisymm thm
+prf 4248:4256 <> vc_max_le
+binder 4267:4267 <> a:59
+binder 4269:4269 <> b:60
+binder 4271:4271 <> c:61
+R4283:4286 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4274:4278 Base <> vc_le def
+R4280:4280 Base <> a:59 var
+R4282:4282 Base <> c:61 var
+R4296:4299 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4287:4291 Base <> vc_le def
+R4293:4293 Base <> b:60 var
+R4295:4295 Base <> c:61 var
+R4300:4304 Base <> vc_le def
+R4307:4312 Base <> vc_max def
+R4314:4314 Base <> a:59 var
+R4316:4316 Base <> b:60 var
+R4319:4319 Base <> c:61 var
+R4357:4367 Coq.Arith.PeanoNat Nat max_lub thm
+R4357:4367 Coq.Arith.PeanoNat Nat max_lub thm
+prf 4387:4395 <> vc_le_min
+binder 4406:4406 <> a:62
+binder 4408:4408 <> b:63
+binder 4410:4410 <> c:64
+R4422:4425 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4413:4417 Base <> vc_le def
+R4419:4419 Base <> c:64 var
+R4421:4421 Base <> a:62 var
+R4435:4438 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4426:4430 Base <> vc_le def
+R4432:4432 Base <> c:64 var
+R4434:4434 Base <> b:63 var
+R4439:4443 Base <> vc_le def
+R4445:4445 Base <> c:64 var
+R4448:4453 Base <> vc_min def
+R4455:4455 Base <> a:62 var
+R4457:4457 Base <> b:63 var
+R4496:4506 Coq.Arith.PeanoNat Nat min_glb thm
+R4496:4506 Coq.Arith.PeanoNat Nat min_glb thm
+def 4610:4620 <> vc_min_list
+R4628:4631 Coq.Init.Datatypes <> list ind
+R4633:4634 Base <> VC def
+binder 4623:4624 <> xs:65
+R4639:4644 Coq.Init.Datatypes <> option ind
+R4646:4647 Base <> VC def
+R4660:4661 Base <> xs:65 var
+R4672:4673 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R4678:4681 Coq.Init.Datatypes <> None constr
+R4688:4691 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4700:4703 Coq.Init.Datatypes <> Some constr
+R4712:4722 Base <> vc_min_list:66 def
+R4759:4762 Coq.Init.Datatypes <> None constr
+R4794:4797 Coq.Init.Datatypes <> Some constr
+R4804:4809 Base <> vc_min def
+prf 4857:4872 <> vc_min_list_none
+binder 4883:4884 <> xs:68
+R4908:4912 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R4901:4903 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4887:4897 Base <> vc_min_list def
+R4899:4900 Base <> xs:68 var
+R4904:4907 Coq.Init.Datatypes <> None constr
+R4915:4917 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4913:4914 Base <> xs:68 var
+R4918:4919 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+prf 4995:5003 <> forall_in
+binder 5015:5015 <> A:69
+R5031:5034 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5030:5030 Base <> A:69 var
+binder 5026:5026 <> P:70
+R5046:5049 Coq.Init.Datatypes <> list ind
+R5051:5051 Base <> A:69 var
+binder 5042:5042 <> l:71
+R5069:5072 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5059:5064 Coq.Lists.List <> Forall ind
+R5068:5068 Base <> l:71 var
+R5066:5066 Base <> P:70 var
+binder 5080:5080 <> x:72
+R5089:5092 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5083:5084 Coq.Lists.List <> In def
+R5088:5088 Base <> l:71 var
+R5086:5086 Base <> x:72 var
+R5093:5093 Base <> P:70 var
+R5095:5095 Base <> x:72 var
+R5133:5137 Coq.Init.Logic <> proj1 thm
+R5140:5152 Coq.Lists.List <> Forall_forall thm
+R5133:5137 Coq.Init.Logic <> proj1 thm
+R5140:5152 Coq.Lists.List <> Forall_forall thm
+prf 5180:5195 <> vc_min_list_spec
+binder 5206:5207 <> xs:73
+binder 5209:5209 <> b:74
+R5239:5246 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5230:5232 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5216:5226 Base <> vc_min_list def
+R5228:5229 Base <> xs:73 var
+R5233:5236 Coq.Init.Datatypes <> Some constr
+R5238:5238 Base <> b:74 var
+R5247:5247 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5278:5287 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5341:5341 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5248:5253 Coq.Lists.List <> Forall ind
+R5276:5277 Base <> xs:73 var
+binder 5260:5260 <> v:75
+R5265:5269 Base <> vc_le def
+R5271:5271 Base <> b:74 var
+R5273:5273 Base <> v:75 var
+binder 5295:5295 <> c:76
+R5328:5331 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5298:5303 Coq.Lists.List <> Forall ind
+R5326:5327 Base <> xs:73 var
+binder 5310:5310 <> v:77
+R5315:5319 Base <> vc_le def
+R5321:5321 Base <> c:76 var
+R5323:5323 Base <> v:77 var
+R5332:5336 Base <> vc_le def
+R5338:5338 Base <> c:76 var
+R5340:5340 Base <> b:74 var
+R5436:5446 Base <> vc_min_list def
+R5436:5446 Base <> vc_min_list def
+R5515:5541 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5595:5595 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5485:5490 Coq.Lists.List <> Forall ind
+binder 5497:5497 <> x:78
+R5502:5506 Base <> vc_le def
+R5510:5510 Base <> x:78 var
+binder 5549:5549 <> c:79
+R5582:5585 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5552:5557 Coq.Lists.List <> Forall ind
+binder 5564:5564 <> v:80
+R5569:5573 Base <> vc_le def
+R5575:5575 Base <> c:79 var
+R5577:5577 Base <> v:80 var
+R5586:5590 Base <> vc_le def
+R5592:5592 Base <> c:79 var
+R5515:5541 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5595:5595 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5485:5490 Coq.Lists.List <> Forall ind
+binder 5497:5497 <> x:81
+R5502:5506 Base <> vc_le def
+R5510:5510 Base <> x:81 var
+binder 5549:5549 <> c:82
+R5582:5585 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5552:5557 Coq.Lists.List <> Forall ind
+binder 5564:5564 <> v:83
+R5569:5573 Base <> vc_le def
+R5575:5575 Base <> c:82 var
+R5577:5577 Base <> v:83 var
+R5586:5590 Base <> vc_le def
+R5592:5592 Base <> c:82 var
+R5627:5633 Coq.Init.Logic <> eq_refl constr
+R5627:5633 Coq.Init.Logic <> eq_refl constr
+R5741:5751 Base <> vc_min_le_l thm
+R5741:5751 Base <> vc_min_le_l thm
+binder 5795:5795 <> x:84
+R5800:5804 Base <> vc_le def
+R5808:5808 Base <> x:84 var
+R5768:5778 Coq.Lists.List <> Forall_impl thm
+binder 5795:5795 <> x:85
+R5800:5804 Base <> vc_le def
+R5808:5808 Base <> x:85 var
+R5768:5778 Coq.Lists.List <> Forall_impl thm
+R5853:5863 Base <> vc_le_trans thm
+R5872:5882 Base <> vc_min_le_r thm
+R5853:5863 Base <> vc_le_trans thm
+R5872:5882 Base <> vc_min_le_r thm
+R5942:5950 Base <> vc_le_min thm
+R5942:5950 Base <> vc_le_min thm
+R5971:5986 Base <> vc_min_list_none thm
+R5971:5986 Base <> vc_min_list_none thm
+R6078:6087 Base <> vc_le_refl thm
+R6078:6087 Base <> vc_le_refl thm

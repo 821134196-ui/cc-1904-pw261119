@@ -1,0 +1,2124 @@
+DIGEST a0d94240136c95cf95dece87e6291061
+FModel
+R1074:1078 Coq.Arith.Arith <> <> lib
+R1080:1082 Coq.micromega.Lia <> <> lib
+R1084:1087 Coq.Lists.List <> <> lib
+R1089:1092 Coq.Bool.Bool <> <> lib
+R1094:1117 Coq.Logic.FunctionalExtensionality <> <> lib
+R1127:1139 Coq.Lists.List ListNotations <> mod
+R1157:1160 Base <> <> lib
+def 1230:1233 <> mkvc
+R1244:1246 Coq.Init.Datatypes <> nat ind
+binder 1236:1236 <> a:1
+binder 1238:1238 <> b:2
+binder 1240:1240 <> c:3
+R1251:1252 Base <> VC def
+binder 1263:1263 <> i:4
+R1274:1274 Model <> i:4 var
+R1281:1282 Base <> N0 constr
+R1287:1287 Model <> a:1 var
+R1291:1292 Base <> N1 constr
+R1297:1297 Model <> b:2 var
+R1301:1302 Base <> N2 constr
+R1307:1307 Model <> c:3 var
+prf 1321:1327 <> mkvc_le
+binder 1338:1338 <> a:6
+binder 1340:1340 <> b:7
+binder 1342:1342 <> c:8
+binder 1344:1345 <> a':9
+binder 1347:1348 <> b':10
+binder 1350:1351 <> c':11
+R1365:1368 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1359:1362 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1358:1358 Model <> a:6 var
+R1363:1364 Model <> a':9 var
+R1376:1379 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1370:1373 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1369:1369 Model <> b:7 var
+R1374:1375 Model <> b':10 var
+R1387:1390 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1381:1384 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R1380:1380 Model <> c:8 var
+R1385:1386 Model <> c':11 var
+R1391:1395 Base <> vc_le def
+R1398:1401 Model <> mkvc def
+R1403:1403 Model <> a:6 var
+R1405:1405 Model <> b:7 var
+R1407:1407 Model <> c:8 var
+R1411:1414 Model <> mkvc def
+R1416:1417 Model <> a':9 var
+R1419:1420 Model <> b':10 var
+R1422:1423 Model <> c':11 var
+def 1521:1525 <> nodes
+R1529:1532 Coq.Init.Datatypes <> list ind
+R1534:1537 Base <> Node ind
+R1542:1542 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1545:1546 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1549:1550 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1553:1553 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R1543:1544 Base <> N0 constr
+R1547:1548 Base <> N1 constr
+R1551:1552 Base <> N2 constr
+rec 1597:1601 <> State
+proj 1625:1630 <> clocks
+proj 1687:1690 <> acks
+proj 1768:1770 <> log
+proj 1824:1827 <> pins
+R1638:1641 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1634:1637 Base <> Node ind
+R1642:1643 Base <> VC def
+R1700:1703 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R1696:1699 Base <> Node ind
+R1704:1705 Base <> VC def
+R1777:1780 Coq.Init.Datatypes <> list ind
+R1782:1783 Base <> VC def
+R1833:1836 Coq.Init.Datatypes <> list ind
+R1838:1839 Base <> VC def
+def 1977:1988 <> global_clock
+R1995:1999 Model <> State rec
+binder 1991:1991 <> s:17
+R2004:2005 Base <> VC def
+R2012:2017 Base <> vc_max def
+R2020:2025 Model <> clocks proj
+R2027:2027 Model <> s:17 var
+R2029:2030 Base <> N0 constr
+R2034:2039 Base <> vc_max def
+R2042:2047 Model <> clocks proj
+R2049:2049 Model <> s:17 var
+R2051:2052 Base <> N1 constr
+R2056:2061 Model <> clocks proj
+R2063:2063 Model <> s:17 var
+R2065:2066 Base <> N2 constr
+ind 2123:2127 <> Event
+constr 2143:2148 <> EWrite
+constr 2207:2211 <> EBeat
+constr 2287:2291 <> EOpen
+constr 2369:2374 <> EClose
+constr 2440:2446 <> EGCSafe
+constr 2517:2524 <> EGCBuggy
+R2155:2158 Base <> Node ind
+binder 2151:2151 <> i:20
+R2221:2224 Base <> Node ind
+binder 2215:2215 <> i:21
+binder 2217:2217 <> j:22
+R2299:2302 Base <> Node ind
+binder 2295:2295 <> i:23
+R2540:2543 Coq.Init.Datatypes <> list ind
+R2545:2548 Base <> Node ind
+binder 2527:2536 <> responders:24
+def 2649:2657 <> set_clock
+R2664:2668 Model <> State rec
+binder 2660:2660 <> s:25
+R2676:2679 Base <> Node ind
+binder 2672:2672 <> i:26
+R2687:2688 Base <> VC def
+binder 2683:2683 <> v:27
+R2693:2697 Model <> State rec
+R2707:2712 Model <> clocks proj
+R2707:2712 Model <> clocks proj
+R2707:2712 Model <> clocks proj
+R2774:2777 Model <> acks proj
+R2774:2777 Model <> acks proj
+R2790:2792 Model <> log proj
+R2790:2792 Model <> log proj
+R2804:2807 Model <> pins proj
+R2804:2807 Model <> pins proj
+binder 2721:2721 <> k:28
+R2729:2739 Base <> node_eq_dec def
+R2741:2741 Model <> k:28 var
+R2743:2743 Model <> i:26 var
+R2757:2762 Model <> clocks proj
+R2764:2764 Model <> s:25 var
+R2766:2766 Model <> k:28 var
+R2750:2750 Model <> v:27 var
+R2782:2785 Model <> acks proj
+R2787:2787 Model <> s:25 var
+R2797:2799 Model <> log proj
+R2801:2801 Model <> s:25 var
+R2812:2815 Model <> pins proj
+R2817:2817 Model <> s:25 var
+def 2835:2842 <> set_acks
+R2849:2853 Model <> State rec
+binder 2845:2845 <> s:29
+R2861:2864 Base <> Node ind
+binder 2857:2857 <> i:30
+R2872:2873 Base <> VC def
+binder 2868:2868 <> v:31
+R2878:2882 Model <> State rec
+R2892:2897 Model <> clocks proj
+R2892:2897 Model <> clocks proj
+R2892:2897 Model <> clocks proj
+R2917:2920 Model <> acks proj
+R2917:2920 Model <> acks proj
+R2980:2982 Model <> log proj
+R2980:2982 Model <> log proj
+R2994:2997 Model <> pins proj
+R2994:2997 Model <> pins proj
+R2902:2907 Model <> clocks proj
+R2909:2909 Model <> s:29 var
+binder 2929:2929 <> k:32
+R2937:2947 Base <> node_eq_dec def
+R2949:2949 Model <> k:32 var
+R2951:2951 Model <> i:30 var
+R2965:2968 Model <> acks proj
+R2970:2970 Model <> s:29 var
+R2972:2972 Model <> k:32 var
+R2958:2958 Model <> v:31 var
+R2987:2989 Model <> log proj
+R2991:2991 Model <> s:29 var
+R3002:3005 Model <> pins proj
+R3007:3007 Model <> s:29 var
+def 3103:3110 <> do_write
+R3117:3121 Model <> State rec
+binder 3113:3113 <> s:33
+R3129:3132 Base <> Node ind
+binder 3125:3125 <> i:34
+R3137:3141 Model <> State rec
+R3158:3163 Base <> vc_upd def
+R3166:3171 Model <> clocks proj
+R3173:3173 Model <> s:33 var
+R3175:3175 Model <> i:34 var
+R3178:3178 Model <> i:34 var
+R3181:3181 Coq.Init.Datatypes <> S constr
+R3184:3189 Model <> clocks proj
+R3191:3191 Model <> s:33 var
+R3193:3193 Model <> i:34 var
+R3195:3195 Model <> i:34 var
+binder 3152:3152 <> c:35
+R3214:3222 Model <> set_clock def
+R3224:3224 Model <> s:33 var
+R3226:3226 Model <> i:34 var
+R3228:3228 Model <> c:35 var
+binder 3208:3209 <> s1:36
+R3245:3252 Model <> set_acks def
+R3254:3255 Model <> s1:36 var
+R3257:3257 Model <> i:34 var
+R3260:3265 Base <> vc_max def
+R3268:3271 Model <> acks proj
+R3273:3273 Model <> s:33 var
+R3275:3275 Model <> i:34 var
+R3278:3278 Model <> c:35 var
+binder 3239:3240 <> s2:37
+R3289:3294 Model <> clocks proj
+R3289:3294 Model <> clocks proj
+R3289:3294 Model <> clocks proj
+R3310:3313 Model <> acks proj
+R3310:3313 Model <> acks proj
+R3332:3334 Model <> log proj
+R3332:3334 Model <> log proj
+R3352:3355 Model <> pins proj
+R3352:3355 Model <> pins proj
+R3299:3304 Model <> clocks proj
+R3306:3307 Model <> s2:37 var
+R3318:3321 Model <> acks proj
+R3323:3324 Model <> s2:37 var
+R3340:3343 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3339:3339 Model <> c:35 var
+R3344:3346 Model <> log proj
+R3348:3349 Model <> s2:37 var
+R3360:3363 Model <> pins proj
+R3365:3366 Model <> s2:37 var
+prf 3421:3431 <> write_clock
+binder 3442:3442 <> s:38
+binder 3444:3444 <> i:39
+binder 3446:3446 <> k:40
+R3476:3482 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3453:3458 Model <> clocks proj
+R3461:3468 Model <> do_write def
+R3470:3470 Model <> s:38 var
+R3472:3472 Model <> i:39 var
+R3475:3475 Model <> k:40 var
+R3486:3496 Base <> node_eq_dec def
+R3498:3498 Model <> k:40 var
+R3500:3500 Model <> i:39 var
+R3553:3558 Model <> clocks proj
+R3560:3560 Model <> s:38 var
+R3562:3562 Model <> k:40 var
+R3507:3512 Base <> vc_upd def
+R3515:3520 Model <> clocks proj
+R3522:3522 Model <> s:38 var
+R3524:3524 Model <> i:39 var
+R3527:3527 Model <> i:39 var
+R3530:3530 Coq.Init.Datatypes <> S constr
+R3533:3538 Model <> clocks proj
+R3540:3540 Model <> s:38 var
+R3542:3542 Model <> i:39 var
+R3544:3544 Model <> i:39 var
+prf 3605:3614 <> write_acks
+binder 3625:3625 <> s:41
+binder 3627:3627 <> i:42
+binder 3629:3629 <> k:43
+R3657:3663 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3636:3639 Model <> acks proj
+R3642:3649 Model <> do_write def
+R3651:3651 Model <> s:41 var
+R3653:3653 Model <> i:42 var
+R3656:3656 Model <> k:43 var
+R3667:3677 Base <> node_eq_dec def
+R3679:3679 Model <> k:43 var
+R3681:3681 Model <> i:42 var
+R3762:3765 Model <> acks proj
+R3767:3767 Model <> s:41 var
+R3769:3769 Model <> k:43 var
+R3692:3697 Base <> vc_max def
+R3700:3703 Model <> acks proj
+R3705:3705 Model <> s:41 var
+R3707:3707 Model <> i:42 var
+R3711:3716 Base <> vc_upd def
+R3719:3724 Model <> clocks proj
+R3726:3726 Model <> s:41 var
+R3728:3728 Model <> i:42 var
+R3731:3731 Model <> i:42 var
+R3734:3734 Coq.Init.Datatypes <> S constr
+R3737:3742 Model <> clocks proj
+R3744:3744 Model <> s:41 var
+R3746:3746 Model <> i:42 var
+R3748:3748 Model <> i:42 var
+prf 3812:3820 <> write_log
+binder 3831:3831 <> s:44
+binder 3833:3833 <> i:45
+R3858:3864 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3840:3842 Model <> log proj
+R3845:3852 Model <> do_write def
+R3854:3854 Model <> s:44 var
+R3856:3856 Model <> i:45 var
+R3905:3908 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3865:3870 Base <> vc_upd def
+R3873:3878 Model <> clocks proj
+R3880:3880 Model <> s:44 var
+R3882:3882 Model <> i:45 var
+R3885:3885 Model <> i:45 var
+R3888:3888 Coq.Init.Datatypes <> S constr
+R3891:3896 Model <> clocks proj
+R3898:3898 Model <> s:44 var
+R3900:3900 Model <> i:45 var
+R3902:3902 Model <> i:45 var
+R3909:3911 Model <> log proj
+R3913:3913 Model <> s:44 var
+prf 3956:3965 <> write_pins
+binder 3976:3976 <> s:46
+binder 3978:3978 <> i:47
+R4000:4002 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R3981:3984 Model <> pins proj
+R3987:3994 Model <> do_write def
+R3996:3996 Model <> s:46 var
+R3998:3998 Model <> i:47 var
+R4003:4006 Model <> pins proj
+R4008:4008 Model <> s:46 var
+prf 4051:4066 <> write_clock_same
+binder 4077:4077 <> s:48
+binder 4079:4079 <> i:49
+R4109:4111 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4086:4091 Model <> clocks proj
+R4094:4101 Model <> do_write def
+R4103:4103 Model <> s:48 var
+R4105:4105 Model <> i:49 var
+R4108:4108 Model <> i:49 var
+R4112:4117 Base <> vc_upd def
+R4120:4125 Model <> clocks proj
+R4127:4127 Model <> s:48 var
+R4129:4129 Model <> i:49 var
+R4132:4132 Model <> i:49 var
+R4135:4135 Coq.Init.Datatypes <> S constr
+R4138:4143 Model <> clocks proj
+R4145:4145 Model <> s:48 var
+R4147:4147 Model <> i:49 var
+R4149:4149 Model <> i:49 var
+R4179:4189 Model <> write_clock thm
+R4179:4189 Model <> write_clock thm
+R4179:4189 Model <> write_clock thm
+R4204:4214 Base <> node_eq_dec def
+R4204:4214 Base <> node_eq_dec def
+prf 4263:4279 <> write_clock_other
+binder 4290:4290 <> s:50
+binder 4292:4292 <> i:51
+binder 4294:4294 <> k:52
+R4303:4310 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4298:4301 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R4297:4297 Model <> k:52 var
+R4302:4302 Model <> i:51 var
+R4334:4336 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4311:4316 Model <> clocks proj
+R4319:4326 Model <> do_write def
+R4328:4328 Model <> s:50 var
+R4330:4330 Model <> i:51 var
+R4333:4333 Model <> k:52 var
+R4337:4342 Model <> clocks proj
+R4344:4344 Model <> s:50 var
+R4346:4346 Model <> k:52 var
+R4383:4393 Model <> write_clock thm
+R4383:4393 Model <> write_clock thm
+R4383:4393 Model <> write_clock thm
+R4408:4418 Base <> node_eq_dec def
+R4408:4418 Base <> node_eq_dec def
+prf 4467:4488 <> write_clock_other_comp
+binder 4499:4499 <> s:53
+binder 4501:4501 <> i:54
+binder 4503:4503 <> k:55
+binder 4505:4505 <> z:56
+R4514:4521 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R4509:4512 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R4508:4508 Model <> k:55 var
+R4513:4513 Model <> i:54 var
+R4547:4549 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4522:4527 Model <> clocks proj
+R4530:4537 Model <> do_write def
+R4539:4539 Model <> s:53 var
+R4541:4541 Model <> i:54 var
+R4544:4544 Model <> k:55 var
+R4546:4546 Model <> z:56 var
+R4550:4555 Model <> clocks proj
+R4557:4557 Model <> s:53 var
+R4559:4559 Model <> k:55 var
+R4561:4561 Model <> z:56 var
+R4598:4614 Model <> write_clock_other thm
+R4598:4614 Model <> write_clock_other thm
+R4598:4614 Model <> write_clock_other thm
+R4598:4614 Model <> write_clock_other thm
+prf 4635:4658 <> write_new_clock_is_local
+binder 4669:4669 <> s:57
+binder 4671:4671 <> i:58
+R4678:4682 Base <> vc_le def
+R4685:4690 Base <> vc_upd def
+R4693:4698 Model <> clocks proj
+R4700:4700 Model <> s:57 var
+R4702:4702 Model <> i:58 var
+R4705:4705 Model <> i:58 var
+R4708:4708 Coq.Init.Datatypes <> S constr
+R4711:4716 Model <> clocks proj
+R4718:4718 Model <> s:57 var
+R4720:4720 Model <> i:58 var
+R4722:4722 Model <> i:58 var
+R4728:4733 Model <> clocks proj
+R4736:4743 Model <> do_write def
+R4745:4745 Model <> s:57 var
+R4747:4747 Model <> i:58 var
+R4750:4750 Model <> i:58 var
+R4787:4802 Model <> write_clock_same thm
+R4787:4802 Model <> write_clock_same thm
+R4787:4802 Model <> write_clock_same thm
+R4816:4825 Base <> vc_le_refl thm
+R4816:4825 Base <> vc_le_refl thm
+prf 4840:4854 <> write_acks_same
+binder 4865:4865 <> s:59
+binder 4867:4867 <> i:60
+R4895:4901 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R4874:4877 Model <> acks proj
+R4880:4887 Model <> do_write def
+R4889:4889 Model <> s:59 var
+R4891:4891 Model <> i:60 var
+R4894:4894 Model <> i:60 var
+R4902:4907 Base <> vc_max def
+R4910:4913 Model <> acks proj
+R4915:4915 Model <> s:59 var
+R4917:4917 Model <> i:60 var
+R4921:4926 Base <> vc_upd def
+R4929:4934 Model <> clocks proj
+R4936:4936 Model <> s:59 var
+R4938:4938 Model <> i:60 var
+R4941:4941 Model <> i:60 var
+R4944:4944 Coq.Init.Datatypes <> S constr
+R4947:4952 Model <> clocks proj
+R4954:4954 Model <> s:59 var
+R4956:4956 Model <> i:60 var
+R4958:4958 Model <> i:60 var
+R4989:4998 Model <> write_acks thm
+R4989:4998 Model <> write_acks thm
+R4989:4998 Model <> write_acks thm
+R5013:5023 Base <> node_eq_dec def
+R5013:5023 Base <> node_eq_dec def
+prf 5072:5087 <> write_acks_other
+binder 5098:5098 <> s:61
+binder 5100:5100 <> i:62
+binder 5102:5102 <> k:63
+R5111:5114 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R5106:5109 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R5105:5105 Model <> k:63 var
+R5110:5110 Model <> i:62 var
+R5136:5138 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5115:5118 Model <> acks proj
+R5121:5128 Model <> do_write def
+R5130:5130 Model <> s:61 var
+R5132:5132 Model <> i:62 var
+R5135:5135 Model <> k:63 var
+R5139:5142 Model <> acks proj
+R5144:5144 Model <> s:61 var
+R5146:5146 Model <> k:63 var
+R5183:5192 Model <> write_acks thm
+R5183:5192 Model <> write_acks thm
+R5183:5192 Model <> write_acks thm
+R5207:5217 Base <> node_eq_dec def
+R5207:5217 Base <> node_eq_dec def
+def 5352:5358 <> do_beat
+R5365:5369 Model <> State rec
+binder 5361:5361 <> s:64
+R5379:5382 Base <> Node ind
+binder 5373:5373 <> i:65
+binder 5375:5375 <> j:66
+R5387:5391 Model <> State rec
+R5408:5413 Base <> vc_max def
+R5416:5421 Model <> clocks proj
+R5423:5423 Model <> s:64 var
+R5425:5425 Model <> i:65 var
+R5429:5434 Model <> clocks proj
+R5436:5436 Model <> s:64 var
+R5438:5438 Model <> j:66 var
+binder 5402:5402 <> m:67
+R5456:5464 Model <> set_clock def
+R5466:5466 Model <> s:64 var
+R5468:5468 Model <> i:65 var
+R5470:5470 Model <> m:67 var
+binder 5450:5451 <> s1:68
+R5477:5484 Model <> set_acks def
+R5486:5487 Model <> s1:68 var
+R5489:5489 Model <> i:65 var
+R5492:5497 Base <> vc_max def
+R5500:5503 Model <> acks proj
+R5505:5505 Model <> s:64 var
+R5507:5507 Model <> i:65 var
+R5511:5516 Model <> clocks proj
+R5518:5518 Model <> s:64 var
+R5520:5520 Model <> j:66 var
+def 5537:5543 <> do_open
+R5550:5554 Model <> State rec
+binder 5546:5546 <> s:69
+R5562:5565 Base <> Node ind
+binder 5558:5558 <> i:70
+R5570:5574 Model <> State rec
+R5584:5589 Model <> clocks proj
+R5584:5589 Model <> clocks proj
+R5584:5589 Model <> clocks proj
+R5604:5607 Model <> acks proj
+R5604:5607 Model <> acks proj
+R5625:5627 Model <> log proj
+R5625:5627 Model <> log proj
+R5639:5642 Model <> pins proj
+R5639:5642 Model <> pins proj
+R5594:5599 Model <> clocks proj
+R5601:5601 Model <> s:69 var
+R5612:5615 Model <> acks proj
+R5617:5617 Model <> s:69 var
+R5632:5634 Model <> log proj
+R5636:5636 Model <> s:69 var
+R5657:5660 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R5647:5652 Model <> clocks proj
+R5654:5654 Model <> s:69 var
+R5656:5656 Model <> i:70 var
+R5661:5664 Model <> pins proj
+R5666:5666 Model <> s:69 var
+def 5684:5691 <> do_close
+R5698:5702 Model <> State rec
+binder 5694:5694 <> s:71
+R5707:5711 Model <> State rec
+R5721:5726 Model <> clocks proj
+R5721:5726 Model <> clocks proj
+R5721:5726 Model <> clocks proj
+R5741:5744 Model <> acks proj
+R5741:5744 Model <> acks proj
+R5762:5764 Model <> log proj
+R5762:5764 Model <> log proj
+R5776:5779 Model <> pins proj
+R5776:5779 Model <> pins proj
+R5731:5736 Model <> clocks proj
+R5738:5738 Model <> s:71 var
+R5749:5752 Model <> acks proj
+R5754:5754 Model <> s:71 var
+R5769:5771 Model <> log proj
+R5773:5773 Model <> s:71 var
+R5790:5793 Model <> pins proj
+R5795:5795 Model <> s:71 var
+R5802:5803 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R5808:5809 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R5814:5817 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+def 5929:5935 <> zero_vc
+R5939:5940 Base <> VC def
+R5945:5948 Model <> mkvc def
+def 5967:5974 <> ack_meet
+R5981:5985 Model <> State rec
+binder 5977:5977 <> s:72
+R5995:5998 Coq.Init.Datatypes <> list ind
+R6000:6003 Base <> Node ind
+binder 5989:5991 <> obs:73
+R6008:6009 Base <> VC def
+R6022:6024 Model <> obs:73 var
+R6035:6036 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R6041:6047 Model <> zero_vc def
+R6053:6053 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6055:6055 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R6060:6063 Model <> acks proj
+R6065:6065 Model <> s:72 var
+R6074:6077 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R6086:6091 Base <> vc_min def
+R6094:6097 Model <> acks proj
+R6099:6099 Model <> s:72 var
+R6105:6112 Model <> ack_meet:74 def
+R6114:6114 Model <> s:72 var
+def 6218:6224 <> hb_full
+R6231:6235 Model <> State rec
+binder 6227:6227 <> s:76
+R6240:6241 Base <> VC def
+R6246:6253 Model <> ack_meet def
+R6255:6255 Model <> s:76 var
+R6257:6261 Model <> nodes def
+def 6353:6362 <> fresh_bool
+R6369:6373 Model <> State rec
+binder 6365:6365 <> s:77
+R6378:6381 Coq.Init.Datatypes <> bool ind
+R6397:6408 Model <> global_clock def
+R6410:6410 Model <> s:77 var
+binder 6392:6392 <> G:78
+R6417:6423 Coq.Lists.List <> forallb def
+R6460:6464 Model <> nodes def
+binder 6430:6430 <> i:79
+R6435:6444 Base <> vc_eq_bool def
+R6447:6450 Model <> acks proj
+R6452:6452 Model <> s:77 var
+R6454:6454 Model <> i:79 var
+R6457:6457 Model <> G:78 var
+def 6557:6566 <> snap_floor
+R6573:6577 Model <> State rec
+binder 6569:6569 <> s:80
+R6582:6587 Coq.Init.Datatypes <> option ind
+R6589:6590 Base <> VC def
+R6595:6605 Base <> vc_min_list def
+R6608:6611 Model <> pins proj
+R6613:6613 Model <> s:80 var
+def 6693:6701 <> effective
+R6708:6712 Model <> State rec
+binder 6704:6704 <> s:81
+R6720:6721 Base <> VC def
+binder 6716:6716 <> h:82
+R6726:6727 Base <> VC def
+R6740:6749 Model <> snap_floor def
+R6751:6751 Model <> s:81 var
+R6762:6765 Coq.Init.Datatypes <> None constr
+R6770:6770 Model <> h:82 var
+R6776:6779 Coq.Init.Datatypes <> Some constr
+R6786:6791 Base <> vc_min def
+R6793:6793 Model <> h:82 var
+def 6894:6902 <> removable
+R6911:6912 Base <> VC def
+binder 6905:6905 <> w:83
+binder 6907:6907 <> L:84
+R6917:6920 Coq.Init.Datatypes <> bool ind
+R6925:6934 Base <> vc_lt_bool def
+R6936:6936 Model <> w:83 var
+R6938:6938 Model <> L:84 var
+def 7014:7020 <> gc_safe
+R7027:7031 Model <> State rec
+binder 7023:7023 <> s:85
+R7036:7040 Model <> State rec
+R7050:7059 Model <> fresh_bool def
+R7061:7061 Model <> s:85 var
+R7252:7252 Model <> s:85 var
+R7079:7087 Model <> effective def
+R7089:7089 Model <> s:85 var
+R7092:7098 Model <> hb_full def
+R7100:7100 Model <> s:85 var
+binder 7074:7074 <> L:86
+R7116:7121 Model <> clocks proj
+R7116:7121 Model <> clocks proj
+R7116:7121 Model <> clocks proj
+R7136:7139 Model <> acks proj
+R7136:7139 Model <> acks proj
+R7162:7164 Model <> log proj
+R7162:7164 Model <> log proj
+R7227:7230 Model <> pins proj
+R7227:7230 Model <> pins proj
+R7126:7131 Model <> clocks proj
+R7133:7133 Model <> s:85 var
+R7144:7147 Model <> acks proj
+R7149:7149 Model <> s:85 var
+R7169:7174 Coq.Lists.List <> filter def
+R7209:7211 Model <> log proj
+R7213:7213 Model <> s:85 var
+binder 7181:7181 <> w:87
+R7186:7189 Coq.Init.Datatypes <> negb def
+R7192:7200 Model <> removable def
+R7202:7202 Model <> w:87 var
+R7204:7204 Model <> L:86 var
+R7235:7238 Model <> pins proj
+R7240:7240 Model <> s:85 var
+def 7345:7352 <> gc_buggy
+R7359:7363 Model <> State rec
+binder 7355:7355 <> s:88
+R7380:7383 Coq.Init.Datatypes <> list ind
+R7385:7388 Base <> Node ind
+binder 7367:7376 <> responders:89
+R7393:7397 Model <> State rec
+R7413:7421 Model <> effective def
+R7423:7423 Model <> s:88 var
+R7426:7433 Model <> ack_meet def
+R7435:7435 Model <> s:88 var
+R7437:7446 Model <> responders:89 var
+binder 7408:7408 <> L:90
+R7457:7462 Model <> clocks proj
+R7457:7462 Model <> clocks proj
+R7457:7462 Model <> clocks proj
+R7477:7480 Model <> acks proj
+R7477:7480 Model <> acks proj
+R7498:7500 Model <> log proj
+R7498:7500 Model <> log proj
+R7558:7561 Model <> pins proj
+R7558:7561 Model <> pins proj
+R7467:7472 Model <> clocks proj
+R7474:7474 Model <> s:88 var
+R7485:7488 Model <> acks proj
+R7490:7490 Model <> s:88 var
+R7505:7510 Coq.Lists.List <> filter def
+R7545:7547 Model <> log proj
+R7549:7549 Model <> s:88 var
+binder 7517:7517 <> w:91
+R7522:7525 Coq.Init.Datatypes <> negb def
+R7528:7536 Model <> removable def
+R7538:7538 Model <> w:91 var
+R7540:7540 Model <> L:90 var
+R7566:7569 Model <> pins proj
+R7571:7571 Model <> s:88 var
+def 7615:7618 <> step
+R7625:7629 Model <> State rec
+binder 7621:7621 <> s:92
+R7637:7641 Model <> Event ind
+binder 7633:7633 <> e:93
+R7646:7650 Model <> State rec
+R7663:7663 Model <> e:93 var
+R7674:7679 Model <> EWrite constr
+R7686:7693 Model <> do_write def
+R7695:7695 Model <> s:92 var
+R7703:7707 Model <> EBeat constr
+R7716:7722 Model <> do_beat def
+R7724:7724 Model <> s:92 var
+R7734:7738 Model <> EOpen constr
+R7745:7751 Model <> do_open def
+R7753:7753 Model <> s:92 var
+R7761:7766 Model <> EClose constr
+R7771:7778 Model <> do_close def
+R7780:7780 Model <> s:92 var
+R7786:7792 Model <> EGCSafe constr
+R7797:7803 Model <> gc_safe def
+R7805:7805 Model <> s:92 var
+R7811:7818 Model <> EGCBuggy constr
+R7827:7834 Model <> gc_buggy def
+R7836:7836 Model <> s:92 var
+def 7859:7861 <> run
+R7868:7872 Model <> State rec
+binder 7864:7864 <> s:95
+R7881:7884 Coq.Init.Datatypes <> list ind
+R7886:7890 Model <> Event ind
+binder 7876:7877 <> es:96
+R7895:7899 Model <> State rec
+R7912:7913 Model <> es:96 var
+R7920:7921 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R7926:7926 Model <> s:95 var
+R7931:7934 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R7943:7945 Model <> run:97 def
+R7948:7951 Model <> step def
+R7953:7953 Model <> s:95 var
+def 8061:8068 <> read_set
+R8075:8079 Model <> State rec
+binder 8071:8071 <> s:99
+R8087:8088 Base <> VC def
+binder 8083:8083 <> p:100
+R8093:8096 Coq.Init.Datatypes <> list ind
+R8098:8099 Base <> VC def
+R8106:8111 Coq.Lists.List <> filter def
+R8140:8142 Model <> log proj
+R8144:8144 Model <> s:99 var
+binder 8118:8118 <> w:101
+R8123:8132 Base <> vc_le_bool def
+R8134:8134 Model <> p:100 var
+R8136:8136 Model <> w:101 var
+def 8303:8305 <> Inv
+R8312:8316 Model <> State rec
+binder 8308:8308 <> s:102
+R8331:8331 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8375:8415 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 8339:8339 <> i:103
+R8342:8346 Base <> vc_le def
+R8349:8352 Model <> acks proj
+R8354:8354 Model <> s:102 var
+R8356:8356 Model <> i:103 var
+R8360:8371 Model <> global_clock def
+R8373:8373 Model <> s:102 var
+R8416:8416 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8456:8500 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 8424:8424 <> i:104
+R8427:8431 Base <> vc_le def
+R8434:8437 Model <> acks proj
+R8439:8439 Model <> s:102 var
+R8441:8441 Model <> i:104 var
+R8445:8450 Model <> clocks proj
+R8452:8452 Model <> s:102 var
+R8454:8454 Model <> i:104 var
+R8551:8578 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8501:8506 Coq.Lists.List <> Forall ind
+R8545:8547 Model <> log proj
+R8549:8549 Model <> s:102 var
+binder 8513:8513 <> w:105
+R8518:8522 Base <> vc_le def
+R8524:8524 Model <> w:105 var
+R8527:8538 Model <> global_clock def
+R8540:8540 Model <> s:102 var
+R8579:8584 Coq.Lists.List <> Forall ind
+R8623:8626 Model <> pins proj
+R8628:8628 Model <> s:102 var
+binder 8591:8591 <> p:106
+R8596:8600 Base <> vc_le def
+R8602:8602 Model <> p:106 var
+R8605:8616 Model <> global_clock def
+R8618:8618 Model <> s:102 var
+prf 8663:8669 <> max3_le
+binder 8680:8680 <> a:107
+binder 8682:8682 <> b:108
+binder 8684:8684 <> c:109
+R8691:8692 Base <> VC def
+binder 8687:8687 <> v:110
+R8709:8712 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8700:8704 Base <> vc_le def
+R8706:8706 Model <> v:110 var
+R8708:8708 Model <> a:107 var
+R8722:8725 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8713:8717 Base <> vc_le def
+R8719:8719 Model <> v:110 var
+R8721:8721 Model <> b:108 var
+R8735:8738 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8726:8730 Base <> vc_le def
+R8732:8732 Model <> v:110 var
+R8734:8734 Model <> c:109 var
+R8739:8743 Base <> vc_le def
+R8745:8745 Model <> v:110 var
+R8748:8753 Base <> vc_max def
+R8755:8755 Model <> a:107 var
+R8758:8763 Base <> vc_max def
+R8765:8765 Model <> b:108 var
+R8767:8767 Model <> c:109 var
+R8821:8824 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R8825:8827 Coq.Init.Peano <> max abbrev
+R8836:8838 Coq.Init.Peano <> max abbrev
+R8821:8824 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R8825:8827 Coq.Init.Peano <> max abbrev
+R8836:8838 Coq.Init.Peano <> max abbrev
+R8863:8870 Coq.Arith.Le <> le_trans abbrev
+R8863:8870 Coq.Arith.Le <> le_trans abbrev
+R8917:8928 Coq.Arith.PeanoNat Nat le_max_l thm
+R8917:8928 Coq.Arith.PeanoNat Nat le_max_l thm
+prf 8943:8960 <> le_max3_components
+R8982:8983 Base <> VC def
+binder 8972:8972 <> v:111
+binder 8974:8974 <> a:112
+binder 8976:8976 <> b:113
+binder 8978:8978 <> c:114
+R9000:9003 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8991:8995 Base <> vc_le def
+R8997:8997 Model <> a:112 var
+R8999:8999 Model <> v:111 var
+R9013:9016 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9004:9008 Base <> vc_le def
+R9010:9010 Model <> b:113 var
+R9012:9012 Model <> v:111 var
+R9026:9029 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9017:9021 Base <> vc_le def
+R9023:9023 Model <> c:114 var
+R9025:9025 Model <> v:111 var
+R9030:9034 Base <> vc_le def
+R9037:9042 Base <> vc_max def
+R9044:9044 Model <> a:112 var
+R9047:9052 Base <> vc_max def
+R9054:9054 Model <> b:113 var
+R9056:9056 Model <> c:114 var
+R9060:9060 Model <> v:111 var
+R9093:9103 Coq.Arith.PeanoNat Nat max_lub thm
+R9118:9128 Coq.Arith.PeanoNat Nat max_lub thm
+R9093:9103 Coq.Arith.PeanoNat Nat max_lub thm
+R9118:9128 Coq.Arith.PeanoNat Nat max_lub thm
+prf 9149:9159 <> Inv_initial
+R9163:9165 Model <> Inv def
+R9168:9174 Model <> mkState constr
+R9186:9192 Model <> zero_vc def
+R9205:9211 Model <> zero_vc def
+R9214:9215 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R9217:9218 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R9238:9240 Model <> Inv def
+prf 9392:9411 <> node_clock_le_global
+binder 9422:9422 <> s:115
+binder 9424:9424 <> k:116
+R9431:9435 Base <> vc_le def
+R9438:9443 Model <> clocks proj
+R9445:9445 Model <> s:115 var
+R9447:9447 Model <> k:116 var
+R9451:9462 Model <> global_clock def
+R9464:9464 Model <> s:115 var
+R9496:9507 Model <> global_clock def
+R9532:9542 Base <> vc_le_max_l thm
+R9532:9542 Base <> vc_le_max_l thm
+R9556:9566 Base <> vc_le_trans thm
+R9576:9586 Base <> vc_le_max_l thm
+R9596:9606 Base <> vc_le_max_r thm
+R9556:9566 Base <> vc_le_trans thm
+R9576:9586 Base <> vc_le_max_l thm
+R9596:9606 Base <> vc_le_max_r thm
+R9621:9631 Base <> vc_le_trans thm
+R9641:9651 Base <> vc_le_max_r thm
+R9661:9671 Base <> vc_le_max_r thm
+R9621:9631 Base <> vc_le_trans thm
+R9641:9651 Base <> vc_le_max_r thm
+R9661:9671 Base <> vc_le_max_r thm
+prf 9687:9710 <> write_clock_component_le
+binder 9721:9721 <> s:117
+binder 9723:9723 <> i:118
+binder 9725:9725 <> k:119
+R9732:9736 Base <> vc_le def
+R9739:9744 Model <> clocks proj
+R9746:9746 Model <> s:117 var
+R9748:9748 Model <> k:119 var
+R9752:9757 Model <> clocks proj
+R9760:9767 Model <> do_write def
+R9769:9769 Model <> s:117 var
+R9771:9771 Model <> i:118 var
+R9774:9774 Model <> k:119 var
+R9811:9821 Base <> node_eq_dec def
+R9811:9821 Base <> node_eq_dec def
+R9848:9863 Model <> write_clock_same thm
+R9848:9863 Model <> write_clock_same thm
+R9848:9863 Model <> write_clock_same thm
+R9889:9899 Base <> node_eq_dec def
+R9889:9899 Base <> node_eq_dec def
+R9928:9938 Base <> vc_upd_same thm
+R9928:9938 Base <> vc_upd_same thm
+R9928:9938 Base <> vc_upd_same thm
+R9947:9950 Coq.Init.Peano <> le_S constr
+R9947:9950 Coq.Init.Peano <> le_S constr
+R9959:9969 Coq.Arith.PeanoNat Nat le_refl thm
+R9959:9969 Coq.Arith.PeanoNat Nat le_refl thm
+R9986:9997 Base <> vc_upd_other thm
+R9986:9997 Base <> vc_upd_other thm
+R9986:9997 Base <> vc_upd_other thm
+R10015:10025 Coq.Arith.PeanoNat Nat le_refl thm
+R10015:10025 Coq.Arith.PeanoNat Nat le_refl thm
+R10040:10056 Model <> write_clock_other thm
+R10040:10056 Model <> write_clock_other thm
+R10040:10056 Model <> write_clock_other thm
+R10074:10083 Base <> vc_le_refl thm
+R10074:10083 Base <> vc_le_refl thm
+prf 10098:10118 <> write_global_monotone
+binder 10129:10129 <> s:120
+binder 10131:10131 <> i:121
+R10138:10142 Base <> vc_le def
+R10145:10156 Model <> global_clock def
+R10158:10158 Model <> s:120 var
+R10162:10173 Model <> global_clock def
+R10176:10183 Model <> do_write def
+R10185:10185 Model <> s:120 var
+R10187:10187 Model <> i:121 var
+R10220:10231 Model <> global_clock def
+R10243:10260 Model <> le_max3_components thm
+R10243:10260 Model <> le_max3_components thm
+R10274:10284 Base <> vc_le_trans thm
+R10295:10318 Model <> write_clock_component_le thm
+R10324:10325 Base <> N0 constr
+R10336:10346 Base <> vc_le_max_l thm
+R10274:10284 Base <> vc_le_trans thm
+R10295:10318 Model <> write_clock_component_le thm
+R10324:10325 Base <> N0 constr
+R10336:10346 Base <> vc_le_max_l thm
+R10361:10371 Base <> vc_le_trans thm
+R10382:10405 Model <> write_clock_component_le thm
+R10411:10412 Base <> N1 constr
+R10430:10440 Base <> vc_le_trans thm
+R10450:10460 Base <> vc_le_max_l thm
+R10470:10480 Base <> vc_le_max_r thm
+R10361:10371 Base <> vc_le_trans thm
+R10382:10405 Model <> write_clock_component_le thm
+R10411:10412 Base <> N1 constr
+R10430:10440 Base <> vc_le_trans thm
+R10450:10460 Base <> vc_le_max_l thm
+R10470:10480 Base <> vc_le_max_r thm
+R10496:10506 Base <> vc_le_trans thm
+R10517:10540 Model <> write_clock_component_le thm
+R10546:10547 Base <> N2 constr
+R10565:10575 Base <> vc_le_trans thm
+R10585:10595 Base <> vc_le_max_r thm
+R10605:10615 Base <> vc_le_max_r thm
+R10496:10506 Base <> vc_le_trans thm
+R10517:10540 Model <> write_clock_component_le thm
+R10546:10547 Base <> N2 constr
+R10565:10575 Base <> vc_le_trans thm
+R10585:10595 Base <> vc_le_max_r thm
+R10605:10615 Base <> vc_le_max_r thm
+prf 10632:10650 <> write_preserves_inv
+binder 10661:10661 <> s:122
+binder 10663:10663 <> i:123
+R10671:10674 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10666:10668 Model <> Inv def
+R10670:10670 Model <> s:122 var
+R10675:10677 Model <> Inv def
+R10680:10687 Model <> do_write def
+R10689:10689 Model <> s:122 var
+R10691:10691 Model <> i:123 var
+R10751:10755 Base <> vc_le def
+R10758:10769 Model <> global_clock def
+R10775:10786 Model <> global_clock def
+R10789:10796 Model <> do_write def
+R10819:10839 Model <> write_global_monotone thm
+R10751:10755 Base <> vc_le def
+R10758:10769 Model <> global_clock def
+R10775:10786 Model <> global_clock def
+R10789:10796 Model <> do_write def
+R10819:10839 Model <> write_global_monotone thm
+R10934:10944 Base <> node_eq_dec def
+R10934:10944 Base <> node_eq_dec def
+R10973:10987 Model <> write_acks_same thm
+R10973:10987 Model <> write_acks_same thm
+R10973:10987 Model <> write_acks_same thm
+R10996:11004 Base <> vc_max_le thm
+R10996:11004 Base <> vc_max_le thm
+R11022:11032 Base <> vc_le_trans thm
+R11022:11032 Base <> vc_le_trans thm
+R11073:11088 Model <> write_clock_same thm
+R11073:11088 Model <> write_clock_same thm
+R11073:11088 Model <> write_clock_same thm
+R11097:11116 Model <> node_clock_le_global thm
+R11097:11116 Model <> node_clock_le_global thm
+R11133:11148 Model <> write_acks_other thm
+R11133:11148 Model <> write_acks_other thm
+R11133:11148 Model <> write_acks_other thm
+R11173:11183 Base <> vc_le_trans thm
+R11173:11183 Base <> vc_le_trans thm
+R11257:11267 Base <> node_eq_dec def
+R11257:11267 Base <> node_eq_dec def
+R11298:11312 Model <> write_acks_same thm
+R11298:11312 Model <> write_acks_same thm
+R11298:11312 Model <> write_acks_same thm
+R11321:11329 Base <> vc_max_le thm
+R11321:11329 Base <> vc_max_le thm
+R11349:11359 Base <> vc_le_trans thm
+R11375:11398 Model <> write_clock_component_le thm
+R11349:11359 Base <> vc_le_trans thm
+R11375:11398 Model <> write_clock_component_le thm
+R11428:11451 Model <> write_new_clock_is_local thm
+R11428:11451 Model <> write_new_clock_is_local thm
+R11477:11492 Model <> write_acks_other thm
+R11495:11511 Model <> write_clock_other thm
+R11477:11492 Model <> write_acks_other thm
+R11477:11492 Model <> write_acks_other thm
+R11495:11511 Model <> write_clock_other thm
+R11495:11511 Model <> write_clock_other thm
+R11694:11706 Coq.Lists.List <> Forall_forall thm
+R11694:11706 Coq.Lists.List <> Forall_forall thm
+R11738:11746 Model <> write_log thm
+R11738:11746 Model <> write_log thm
+R11738:11746 Model <> write_log thm
+R11813:11828 Model <> write_clock_same thm
+R11813:11828 Model <> write_clock_same thm
+R11813:11828 Model <> write_clock_same thm
+R11837:11856 Model <> node_clock_le_global thm
+R11837:11856 Model <> node_clock_le_global thm
+R11878:11888 Base <> vc_le_trans thm
+R11897:11901 Coq.Init.Logic <> proj1 thm
+R11904:11916 Coq.Lists.List <> Forall_forall thm
+R11878:11888 Base <> vc_le_trans thm
+R11897:11901 Coq.Init.Logic <> proj1 thm
+R11904:11916 Coq.Lists.List <> Forall_forall thm
+R12027:12039 Coq.Lists.List <> Forall_forall thm
+R12027:12039 Coq.Lists.List <> Forall_forall thm
+R12072:12082 Base <> vc_le_trans thm
+R12091:12095 Coq.Init.Logic <> proj1 thm
+R12098:12110 Coq.Lists.List <> Forall_forall thm
+R12072:12082 Base <> vc_le_trans thm
+R12091:12095 Coq.Init.Logic <> proj1 thm
+R12098:12110 Coq.Lists.List <> Forall_forall thm
+prf 12145:12154 <> beat_clock
+binder 12165:12165 <> s:124
+binder 12167:12167 <> i:125
+binder 12169:12169 <> j:126
+binder 12171:12171 <> k:127
+R12202:12208 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12178:12183 Model <> clocks proj
+R12186:12192 Model <> do_beat def
+R12194:12194 Model <> s:124 var
+R12196:12196 Model <> i:125 var
+R12198:12198 Model <> j:126 var
+R12201:12201 Model <> k:127 var
+R12212:12222 Base <> node_eq_dec def
+R12224:12224 Model <> k:127 var
+R12226:12226 Model <> i:125 var
+R12271:12276 Model <> clocks proj
+R12278:12278 Model <> s:124 var
+R12280:12280 Model <> k:127 var
+R12233:12238 Base <> vc_max def
+R12241:12246 Model <> clocks proj
+R12248:12248 Model <> s:124 var
+R12250:12250 Model <> i:125 var
+R12254:12259 Model <> clocks proj
+R12261:12261 Model <> s:124 var
+R12263:12263 Model <> j:126 var
+prf 12323:12331 <> beat_acks
+binder 12342:12342 <> s:128
+binder 12344:12344 <> i:129
+binder 12346:12346 <> j:130
+binder 12348:12348 <> k:131
+R12377:12383 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12355:12358 Model <> acks proj
+R12361:12367 Model <> do_beat def
+R12369:12369 Model <> s:128 var
+R12371:12371 Model <> i:129 var
+R12373:12373 Model <> j:130 var
+R12376:12376 Model <> k:131 var
+R12387:12397 Base <> node_eq_dec def
+R12399:12399 Model <> k:131 var
+R12401:12401 Model <> i:129 var
+R12452:12455 Model <> acks proj
+R12457:12457 Model <> s:128 var
+R12459:12459 Model <> k:131 var
+R12412:12417 Base <> vc_max def
+R12420:12423 Model <> acks proj
+R12425:12425 Model <> s:128 var
+R12427:12427 Model <> i:129 var
+R12431:12436 Model <> clocks proj
+R12438:12438 Model <> s:128 var
+R12440:12440 Model <> j:130 var
+prf 12502:12514 <> beat_clock_le
+binder 12525:12525 <> s:132
+binder 12527:12527 <> i:133
+binder 12529:12529 <> j:134
+binder 12531:12531 <> k:135
+R12538:12542 Base <> vc_le def
+R12545:12550 Model <> clocks proj
+R12552:12552 Model <> s:132 var
+R12554:12554 Model <> k:135 var
+R12558:12563 Model <> clocks proj
+R12566:12572 Model <> do_beat def
+R12574:12574 Model <> s:132 var
+R12576:12576 Model <> i:133 var
+R12578:12578 Model <> j:134 var
+R12581:12581 Model <> k:135 var
+R12620:12630 Base <> node_eq_dec def
+R12620:12630 Base <> node_eq_dec def
+R12657:12666 Model <> beat_clock thm
+R12657:12666 Model <> beat_clock thm
+R12657:12666 Model <> beat_clock thm
+R12679:12689 Base <> node_eq_dec def
+R12679:12689 Base <> node_eq_dec def
+R12721:12731 Base <> vc_le_max_l thm
+R12721:12731 Base <> vc_le_max_l thm
+R12746:12755 Model <> beat_clock thm
+R12746:12755 Model <> beat_clock thm
+R12746:12755 Model <> beat_clock thm
+R12768:12778 Base <> node_eq_dec def
+R12768:12778 Base <> node_eq_dec def
+R12810:12819 Base <> vc_le_refl thm
+R12810:12819 Base <> vc_le_refl thm
+prf 12834:12853 <> beat_global_monotone
+binder 12864:12864 <> s:136
+binder 12866:12866 <> i:137
+binder 12868:12868 <> j:138
+R12875:12879 Base <> vc_le def
+R12882:12893 Model <> global_clock def
+R12895:12895 Model <> s:136 var
+R12899:12910 Model <> global_clock def
+R12913:12919 Model <> do_beat def
+R12921:12921 Model <> s:136 var
+R12923:12923 Model <> i:137 var
+R12925:12925 Model <> j:138 var
+R12960:12971 Model <> global_clock def
+R12983:13000 Model <> le_max3_components thm
+R12983:13000 Model <> le_max3_components thm
+R13014:13024 Base <> vc_le_trans thm
+R13035:13047 Model <> beat_clock_le thm
+R13055:13056 Base <> N0 constr
+R13067:13077 Base <> vc_le_max_l thm
+R13014:13024 Base <> vc_le_trans thm
+R13035:13047 Model <> beat_clock_le thm
+R13055:13056 Base <> N0 constr
+R13067:13077 Base <> vc_le_max_l thm
+R13092:13102 Base <> vc_le_trans thm
+R13113:13125 Model <> beat_clock_le thm
+R13133:13134 Base <> N1 constr
+R13152:13162 Base <> vc_le_trans thm
+R13172:13182 Base <> vc_le_max_l thm
+R13192:13202 Base <> vc_le_max_r thm
+R13092:13102 Base <> vc_le_trans thm
+R13113:13125 Model <> beat_clock_le thm
+R13133:13134 Base <> N1 constr
+R13152:13162 Base <> vc_le_trans thm
+R13172:13182 Base <> vc_le_max_l thm
+R13192:13202 Base <> vc_le_max_r thm
+R13218:13228 Base <> vc_le_trans thm
+R13239:13251 Model <> beat_clock_le thm
+R13259:13260 Base <> N2 constr
+R13278:13288 Base <> vc_le_trans thm
+R13298:13308 Base <> vc_le_max_r thm
+R13318:13328 Base <> vc_le_max_r thm
+R13218:13228 Base <> vc_le_trans thm
+R13239:13251 Model <> beat_clock_le thm
+R13259:13260 Base <> N2 constr
+R13278:13288 Base <> vc_le_trans thm
+R13298:13308 Base <> vc_le_max_r thm
+R13318:13328 Base <> vc_le_max_r thm
+prf 13345:13362 <> beat_preserves_inv
+binder 13373:13373 <> s:139
+binder 13375:13375 <> i:140
+binder 13377:13377 <> j:141
+R13385:13388 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13380:13382 Model <> Inv def
+R13384:13384 Model <> s:139 var
+R13389:13391 Model <> Inv def
+R13394:13400 Model <> do_beat def
+R13402:13402 Model <> s:139 var
+R13404:13404 Model <> i:140 var
+R13406:13406 Model <> j:141 var
+R13468:13472 Base <> vc_le def
+R13475:13486 Model <> global_clock def
+R13492:13503 Model <> global_clock def
+R13506:13512 Model <> do_beat def
+R13537:13556 Model <> beat_global_monotone thm
+R13468:13472 Base <> vc_le def
+R13475:13486 Model <> global_clock def
+R13492:13503 Model <> global_clock def
+R13506:13512 Model <> do_beat def
+R13537:13556 Model <> beat_global_monotone thm
+R13612:13622 Base <> node_eq_dec def
+R13612:13622 Base <> node_eq_dec def
+R13651:13659 Model <> beat_acks thm
+R13651:13659 Model <> beat_acks thm
+R13651:13659 Model <> beat_acks thm
+R13672:13682 Base <> node_eq_dec def
+R13672:13682 Base <> node_eq_dec def
+R13714:13722 Base <> vc_max_le thm
+R13714:13722 Base <> vc_max_le thm
+R13740:13750 Base <> vc_le_trans thm
+R13740:13750 Base <> vc_le_trans thm
+R13787:13797 Base <> vc_le_trans thm
+R13806:13825 Model <> node_clock_le_global thm
+R13787:13797 Base <> vc_le_trans thm
+R13806:13825 Model <> node_clock_le_global thm
+R13853:13861 Model <> beat_acks thm
+R13853:13861 Model <> beat_acks thm
+R13853:13861 Model <> beat_acks thm
+R13874:13884 Base <> node_eq_dec def
+R13874:13884 Base <> node_eq_dec def
+R13923:13933 Base <> vc_le_trans thm
+R13923:13933 Base <> vc_le_trans thm
+R14007:14017 Base <> node_eq_dec def
+R14007:14017 Base <> node_eq_dec def
+R14048:14056 Model <> beat_acks thm
+R14059:14068 Model <> beat_clock thm
+R14048:14056 Model <> beat_acks thm
+R14048:14056 Model <> beat_acks thm
+R14059:14068 Model <> beat_clock thm
+R14059:14068 Model <> beat_clock thm
+R14089:14099 Base <> node_eq_dec def
+R14089:14099 Base <> node_eq_dec def
+R14139:14147 Base <> vc_max_le thm
+R14139:14147 Base <> vc_max_le thm
+R14167:14177 Base <> vc_le_trans thm
+R14202:14212 Base <> vc_le_max_l thm
+R14167:14177 Base <> vc_le_trans thm
+R14202:14212 Base <> vc_le_max_l thm
+R14234:14244 Base <> vc_le_max_r thm
+R14234:14244 Base <> vc_le_max_r thm
+R14265:14273 Model <> beat_acks thm
+R14276:14285 Model <> beat_clock thm
+R14265:14273 Model <> beat_acks thm
+R14265:14273 Model <> beat_acks thm
+R14276:14285 Model <> beat_clock thm
+R14276:14285 Model <> beat_clock thm
+R14306:14316 Base <> node_eq_dec def
+R14306:14316 Base <> node_eq_dec def
+R14383:14395 Coq.Lists.List <> Forall_forall thm
+R14383:14395 Coq.Lists.List <> Forall_forall thm
+R14426:14436 Base <> vc_le_trans thm
+R14445:14449 Coq.Init.Logic <> proj1 thm
+R14452:14464 Coq.Lists.List <> Forall_forall thm
+R14426:14436 Base <> vc_le_trans thm
+R14445:14449 Coq.Init.Logic <> proj1 thm
+R14452:14464 Coq.Lists.List <> Forall_forall thm
+R14501:14513 Coq.Lists.List <> Forall_forall thm
+R14501:14513 Coq.Lists.List <> Forall_forall thm
+R14544:14554 Base <> vc_le_trans thm
+R14563:14567 Coq.Init.Logic <> proj1 thm
+R14570:14582 Coq.Lists.List <> Forall_forall thm
+R14544:14554 Base <> vc_le_trans thm
+R14563:14567 Coq.Init.Logic <> proj1 thm
+R14570:14582 Coq.Lists.List <> Forall_forall thm
+prf 14617:14634 <> open_preserves_inv
+binder 14645:14645 <> s:142
+binder 14647:14647 <> i:143
+R14655:14658 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14650:14652 Model <> Inv def
+R14654:14654 Model <> s:142 var
+R14659:14661 Model <> Inv def
+R14664:14670 Model <> do_open def
+R14672:14672 Model <> s:142 var
+R14674:14674 Model <> i:143 var
+R14724:14730 Model <> do_open def
+R14824:14843 Model <> node_clock_le_global thm
+R14824:14843 Model <> node_clock_le_global thm
+prf 14879:14897 <> close_preserves_inv
+binder 14908:14908 <> s:144
+R14916:14919 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14911:14913 Model <> Inv def
+R14915:14915 Model <> s:144 var
+R14920:14922 Model <> Inv def
+R14925:14932 Model <> do_close def
+R14934:14934 Model <> s:144 var
+R14982:14989 Model <> do_close def
+prf 15430:15449 <> removable_below_pins
+binder 15460:15460 <> s:145
+binder 15462:15462 <> L:146
+binder 15464:15464 <> w:147
+binder 15466:15466 <> P:148
+R15478:15481 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15473:15475 Model <> Inv def
+R15477:15477 Model <> s:145 var
+R15503:15506 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15494:15496 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15482:15491 Model <> snap_floor def
+R15493:15493 Model <> s:145 var
+R15497:15500 Coq.Init.Datatypes <> Some constr
+R15502:15502 Model <> P:148 var
+R15516:15523 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15507:15511 Base <> vc_le def
+R15513:15513 Model <> L:146 var
+R15515:15515 Model <> P:148 var
+R15544:15551 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15537:15539 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15524:15532 Model <> removable def
+R15534:15534 Model <> w:147 var
+R15536:15536 Model <> L:146 var
+R15540:15543 Coq.Init.Datatypes <> true constr
+binder 15559:15559 <> p:149
+R15575:15578 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15562:15563 Coq.Lists.List <> In def
+R15568:15571 Model <> pins proj
+R15573:15573 Model <> s:145 var
+R15565:15565 Model <> p:149 var
+R15593:15595 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15579:15588 Base <> vc_le_bool def
+R15590:15590 Model <> p:149 var
+R15592:15592 Model <> w:147 var
+R15596:15600 Coq.Init.Datatypes <> false constr
+R15657:15670 Base <> vc_lt_bool_iff thm
+R15657:15670 Base <> vc_lt_bool_iff thm
+R15723:15738 Base <> vc_min_list_spec thm
+R15741:15744 Model <> pins proj
+R15723:15738 Base <> vc_min_list_spec thm
+R15741:15744 Model <> pins proj
+R15802:15806 Base <> vc_le def
+R15802:15806 Base <> vc_le def
+R15827:15835 Base <> forall_in thm
+R15864:15867 Model <> pins proj
+R15846:15847 Base <> VC def
+binder 15842:15842 <> v:150
+R15852:15856 Base <> vc_le def
+R15860:15860 Model <> v:150 var
+R15827:15835 Base <> forall_in thm
+R15864:15867 Model <> pins proj
+R15846:15847 Base <> VC def
+binder 15842:15842 <> v:151
+R15852:15856 Base <> vc_le def
+R15860:15860 Model <> v:151 var
+R15906:15910 Base <> vc_le def
+R15906:15910 Base <> vc_le def
+R15927:15937 Base <> vc_le_trans thm
+R15927:15937 Base <> vc_le_trans thm
+R15975:15979 Base <> vc_le def
+R15975:15979 Base <> vc_le def
+R16000:16010 Base <> vc_le_trans thm
+R16000:16010 Base <> vc_le_trans thm
+R16044:16053 Base <> vc_le_bool def
+R16044:16053 Base <> vc_le_bool def
+R16093:16106 Base <> vc_le_bool_iff thm
+R16093:16106 Base <> vc_le_bool_iff thm
+R16132:16136 Base <> vc_le def
+R16132:16136 Base <> vc_le def
+R16157:16167 Base <> vc_le_trans thm
+R16157:16167 Base <> vc_le_trans thm
+R16203:16207 Base <> vc_eq def
+R16203:16207 Base <> vc_eq def
+R16227:16239 Base <> vc_le_antisym thm
+R16227:16239 Base <> vc_le_antisym thm
+R16298:16302 Base <> vc_eq def
+R16298:16302 Base <> vc_eq def
+R16322:16334 Base <> vc_le_antisym thm
+R16322:16334 Base <> vc_le_antisym thm
+R16372:16382 Base <> vc_le_trans thm
+R16372:16382 Base <> vc_le_trans thm
+prf 16601:16617 <> effective_bounded
+binder 16628:16628 <> s:152
+binder 16630:16630 <> h:153
+R16643:16652 Model <> snap_floor def
+R16654:16654 Model <> s:152 var
+R16667:16670 Coq.Init.Datatypes <> None constr
+R16688:16690 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16675:16683 Model <> effective def
+R16685:16685 Model <> s:152 var
+R16687:16687 Model <> h:153 var
+R16691:16691 Model <> h:153 var
+R16699:16702 Coq.Init.Datatypes <> Some constr
+R16709:16713 Base <> vc_le def
+R16716:16724 Model <> effective def
+R16726:16726 Model <> s:152 var
+R16728:16728 Model <> h:153 var
+R16770:16778 Model <> effective def
+R16781:16790 Model <> snap_floor def
+R16805:16815 Base <> vc_min_list def
+R16818:16821 Model <> pins proj
+R16805:16815 Base <> vc_min_list def
+R16818:16821 Model <> pins proj
+R16852:16862 Base <> vc_min_le_r thm
+R16852:16862 Base <> vc_min_le_r thm
+prf 17034:17055 <> readable_not_removable
+binder 17066:17066 <> s:154
+binder 17068:17068 <> L:155
+binder 17070:17070 <> w:156
+binder 17072:17072 <> p:157
+R17084:17087 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17079:17081 Model <> Inv def
+R17083:17083 Model <> s:154 var
+R17101:17108 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17088:17089 Coq.Lists.List <> In def
+R17094:17097 Model <> pins proj
+R17099:17099 Model <> s:154 var
+R17091:17091 Model <> p:157 var
+R17109:17109 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17154:17162 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 17117:17117 <> P:158
+R17141:17144 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17132:17134 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17120:17129 Model <> snap_floor def
+R17131:17131 Model <> s:154 var
+R17135:17138 Coq.Init.Datatypes <> Some constr
+R17140:17140 Model <> P:158 var
+R17145:17149 Base <> vc_le def
+R17151:17151 Model <> L:155 var
+R17153:17153 Model <> P:158 var
+R17184:17187 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17177:17179 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17163:17172 Base <> vc_le_bool def
+R17174:17174 Model <> p:157 var
+R17176:17176 Model <> w:156 var
+R17180:17183 Coq.Init.Datatypes <> true constr
+R17201:17203 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17188:17196 Model <> removable def
+R17198:17198 Model <> w:156 var
+R17200:17200 Model <> L:155 var
+R17204:17208 Coq.Init.Datatypes <> false constr
+R17262:17272 Base <> vc_min_list def
+R17275:17278 Model <> pins proj
+R17262:17272 Base <> vc_min_list def
+R17275:17278 Model <> pins proj
+R17329:17331 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17317:17326 Model <> snap_floor def
+R17332:17335 Coq.Init.Datatypes <> Some constr
+R17329:17331 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17317:17326 Model <> snap_floor def
+R17332:17335 Coq.Init.Datatypes <> Some constr
+R17354:17363 Model <> snap_floor def
+R17395:17399 Base <> vc_le def
+R17395:17399 Base <> vc_le def
+R17441:17449 Model <> removable def
+R17441:17449 Model <> removable def
+R17522:17524 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17508:17517 Base <> vc_le_bool def
+R17525:17529 Coq.Init.Datatypes <> false constr
+R17522:17524 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17508:17517 Base <> vc_le_bool def
+R17525:17529 Coq.Init.Datatypes <> false constr
+R17546:17565 Model <> removable_below_pins thm
+R17546:17565 Model <> removable_below_pins thm
+R17634:17649 Base <> vc_min_list_none thm
+R17634:17649 Base <> vc_min_list_none thm
+prf 17846:17863 <> filter_filter_comm
+binder 17875:17875 <> A:159
+R17893:17896 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17892:17892 Model <> A:159 var
+R17897:17900 Coq.Init.Datatypes <> bool ind
+binder 17886:17886 <> f:160
+binder 17888:17888 <> g:161
+R17908:17911 Coq.Init.Datatypes <> list ind
+R17913:17913 Model <> A:159 var
+binder 17904:17904 <> l:162
+R17942:17944 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17921:17926 Coq.Lists.List <> filter def
+R17931:17936 Coq.Lists.List <> filter def
+R17940:17940 Model <> l:162 var
+R17938:17938 Model <> g:161 var
+R17928:17928 Model <> f:160 var
+R17945:17950 Coq.Lists.List <> filter def
+R17974:17974 Model <> l:162 var
+binder 17957:17957 <> x:163
+R17965:17968 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R17962:17962 Model <> f:160 var
+R17964:17964 Model <> x:163 var
+R17969:17969 Model <> g:161 var
+R17971:17971 Model <> x:163 var
+R18056:18061 Coq.Lists.List <> filter def
+R18078:18083 Coq.Lists.List <> filter def
+R18078:18083 Coq.Lists.List <> filter def
+prf 18203:18219 <> filter_strengthen
+binder 18231:18231 <> A:164
+R18249:18252 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18248:18248 Model <> A:164 var
+R18253:18256 Coq.Init.Datatypes <> bool ind
+binder 18242:18242 <> f:165
+binder 18244:18244 <> g:166
+R18264:18267 Coq.Init.Datatypes <> list ind
+R18269:18269 Model <> A:164 var
+binder 18260:18260 <> l:167
+R18277:18277 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18322:18330 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 18285:18285 <> x:168
+R18294:18297 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18288:18289 Coq.Lists.List <> In def
+R18293:18293 Model <> l:167 var
+R18291:18291 Model <> x:168 var
+R18308:18311 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18301:18303 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18298:18298 Model <> f:165 var
+R18300:18300 Model <> x:168 var
+R18304:18307 Coq.Init.Datatypes <> true constr
+R18315:18317 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18312:18312 Model <> g:166 var
+R18314:18314 Model <> x:168 var
+R18318:18321 Coq.Init.Datatypes <> true constr
+R18361:18363 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18331:18336 Coq.Lists.List <> filter def
+R18360:18360 Model <> l:167 var
+binder 18343:18343 <> x:169
+R18351:18354 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18348:18348 Model <> f:165 var
+R18350:18350 Model <> x:169 var
+R18355:18355 Model <> g:166 var
+R18357:18357 Model <> x:169 var
+R18364:18369 Coq.Lists.List <> filter def
+R18373:18373 Model <> l:167 var
+R18371:18371 Model <> f:165 var
+binder 18470:18470 <> y:170
+R18479:18482 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18473:18474 Coq.Lists.List <> In def
+R18476:18476 Model <> y:170 var
+R18493:18496 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18486:18488 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18485:18485 Model <> y:170 var
+R18489:18492 Coq.Init.Datatypes <> true constr
+R18500:18502 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18499:18499 Model <> y:170 var
+R18503:18506 Coq.Init.Datatypes <> true constr
+binder 18470:18470 <> y:171
+R18479:18482 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18473:18474 Coq.Lists.List <> In def
+R18476:18476 Model <> y:171 var
+R18493:18496 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18486:18488 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18485:18485 Model <> y:171 var
+R18489:18492 Coq.Init.Datatypes <> true constr
+R18500:18502 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18499:18499 Model <> y:171 var
+R18503:18506 Coq.Init.Datatypes <> true constr
+R18617:18619 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18620:18623 Coq.Init.Datatypes <> true constr
+R18617:18619 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18620:18623 Coq.Init.Datatypes <> true constr
+R18647:18655 Coq.Init.Logic <> or_introl constr
+R18657:18663 Coq.Init.Logic <> eq_refl constr
+R18647:18655 Coq.Init.Logic <> or_introl constr
+R18657:18663 Coq.Init.Logic <> eq_refl constr
+prf 18831:18852 <> gc_safe_keeps_read_set
+binder 18863:18863 <> s:172
+binder 18865:18865 <> p:173
+R18877:18880 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18872:18874 Model <> Inv def
+R18876:18876 Model <> s:172 var
+R18894:18901 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18881:18882 Coq.Lists.List <> In def
+R18887:18890 Model <> pins proj
+R18892:18892 Model <> s:172 var
+R18884:18884 Model <> p:173 var
+R18924:18926 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18902:18909 Model <> read_set def
+R18912:18918 Model <> gc_safe def
+R18920:18920 Model <> s:172 var
+R18923:18923 Model <> p:173 var
+R18927:18934 Model <> read_set def
+R18936:18936 Model <> s:172 var
+R18938:18938 Model <> p:173 var
+R18977:18984 Model <> read_set def
+R18987:18993 Model <> gc_safe def
+R19008:19017 Model <> fresh_bool def
+R19008:19017 Model <> fresh_bool def
+binder 19081:19081 <> w:174
+R19111:19120 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19104:19106 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19090:19099 Base <> vc_le_bool def
+R19103:19103 Model <> w:174 var
+R19107:19110 Coq.Init.Datatypes <> true constr
+R19158:19160 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19121:19129 Model <> removable def
+R19131:19131 Model <> w:174 var
+R19134:19142 Model <> effective def
+R19147:19153 Model <> hb_full def
+R19161:19165 Coq.Init.Datatypes <> false constr
+binder 19081:19081 <> w:175
+R19111:19120 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19104:19106 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19090:19099 Base <> vc_le_bool def
+R19103:19103 Model <> w:175 var
+R19107:19110 Coq.Init.Datatypes <> true constr
+R19158:19160 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19121:19129 Model <> removable def
+R19131:19131 Model <> w:175 var
+R19134:19142 Model <> effective def
+R19147:19153 Model <> hb_full def
+R19161:19165 Coq.Init.Datatypes <> false constr
+R19197:19218 Model <> readable_not_removable thm
+R19223:19231 Model <> effective def
+R19236:19242 Model <> hb_full def
+R19197:19218 Model <> readable_not_removable thm
+R19223:19231 Model <> effective def
+R19236:19242 Model <> hb_full def
+R19296:19312 Model <> effective_bounded thm
+R19317:19323 Model <> hb_full def
+R19296:19312 Model <> effective_bounded thm
+R19317:19323 Model <> hb_full def
+R19537:19539 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19514:19519 Coq.Lists.List <> filter def
+R19525:19530 Coq.Lists.List <> filter def
+R19540:19545 Coq.Lists.List <> filter def
+R19537:19539 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19514:19519 Coq.Lists.List <> filter def
+R19525:19530 Coq.Lists.List <> filter def
+R19540:19545 Coq.Lists.List <> filter def
+R19570:19587 Model <> filter_filter_comm thm
+R19570:19587 Model <> filter_filter_comm thm
+R19570:19587 Model <> filter_filter_comm thm
+R19609:19625 Model <> filter_strengthen thm
+R19609:19625 Model <> filter_strengthen thm
+prf 19776:19801 <> gc_safe_blocked_when_stale
+binder 19812:19812 <> s:176
+R19835:19838 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19827:19829 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19815:19824 Model <> fresh_bool def
+R19826:19826 Model <> s:176 var
+R19830:19834 Coq.Init.Datatypes <> false constr
+R19848:19850 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19839:19845 Model <> gc_safe def
+R19847:19847 Model <> s:176 var
+R19851:19851 Model <> s:176 var
+R19880:19886 Model <> gc_safe def
+prf 19996:20003 <> vc_pi_eq
+R20020:20021 Base <> VC def
+binder 20014:20014 <> a:177
+binder 20016:20016 <> b:178
+R20024:20024 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20044:20048 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 20032:20032 <> i:179
+R20038:20040 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20035:20035 Model <> a:177 var
+R20037:20037 Model <> i:179 var
+R20041:20041 Model <> b:178 var
+R20043:20043 Model <> i:179 var
+R20050:20052 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20049:20049 Model <> a:177 var
+R20053:20053 Model <> b:178 var
+prf 20196:20208 <> vc_antisym_eq
+R20225:20226 Base <> VC def
+binder 20219:20219 <> a:180
+binder 20221:20221 <> b:181
+R20238:20241 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20229:20233 Base <> vc_le def
+R20235:20235 Model <> a:180 var
+R20237:20237 Model <> b:181 var
+R20251:20254 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20242:20246 Base <> vc_le def
+R20248:20248 Model <> b:181 var
+R20250:20250 Model <> a:180 var
+R20256:20258 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20255:20255 Model <> a:180 var
+R20259:20259 Model <> b:181 var
+R20295:20302 Model <> vc_pi_eq thm
+R20295:20302 Model <> vc_pi_eq thm
+R20322:20336 Coq.Arith.PeanoNat Nat le_antisymm thm
+R20322:20336 Coq.Arith.PeanoNat Nat le_antisymm thm
+prf 20469:20494 <> active_write_not_removable
+binder 20505:20505 <> s:182
+binder 20507:20507 <> w:183
+binder 20509:20509 <> L:184
+R20521:20524 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20516:20518 Model <> Inv def
+R20520:20520 Model <> s:182 var
+R20544:20547 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20525:20529 Base <> vc_le def
+R20531:20531 Model <> L:184 var
+R20534:20540 Model <> hb_full def
+R20542:20542 Model <> s:182 var
+R20569:20576 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20548:20549 Coq.Init.Logic <> ::type_scope:'~'_x not
+R20550:20554 Base <> vc_le def
+R20556:20556 Model <> w:183 var
+R20559:20565 Model <> hb_full def
+R20567:20567 Model <> s:182 var
+R20590:20592 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20577:20585 Model <> removable def
+R20587:20587 Model <> w:183 var
+R20589:20589 Model <> L:184 var
+R20593:20597 Coq.Init.Datatypes <> false constr
+R20652:20660 Model <> removable def
+R20652:20660 Model <> removable def
+R20698:20711 Base <> vc_lt_bool_iff thm
+R20698:20711 Base <> vc_lt_bool_iff thm
+R20775:20785 Base <> vc_le_trans thm
+R20792:20798 Model <> hb_full def
+R20775:20785 Base <> vc_le_trans thm
+R20792:20798 Model <> hb_full def
+prf 20978:20993 <> write_log_subset
+binder 21004:21004 <> s:185
+binder 21006:21006 <> i:186
+binder 21008:21008 <> w:187
+R21023:21026 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21011:21012 Coq.Lists.List <> In def
+R21017:21019 Model <> log proj
+R21021:21021 Model <> s:185 var
+R21014:21014 Model <> w:187 var
+R21027:21028 Coq.Lists.List <> In def
+R21033:21035 Model <> log proj
+R21038:21045 Model <> do_write def
+R21047:21047 Model <> s:185 var
+R21049:21049 Model <> i:186 var
+R21030:21030 Model <> w:187 var
+R21087:21094 Model <> do_write def
+prf 21133:21153 <> no_delete_keeps_reads
+binder 21164:21164 <> s:188
+binder 21166:21167 <> s':189
+binder 21169:21169 <> p:190
+binder 21171:21171 <> w:191
+R21192:21195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21184:21186 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21178:21180 Model <> log proj
+R21182:21183 Model <> s':189 var
+R21187:21189 Model <> log proj
+R21191:21191 Model <> s:188 var
+R21215:21218 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21196:21197 Coq.Lists.List <> In def
+R21202:21209 Model <> read_set def
+R21211:21211 Model <> s:188 var
+R21213:21213 Model <> p:190 var
+R21199:21199 Model <> w:191 var
+R21219:21220 Coq.Lists.List <> In def
+R21225:21232 Model <> read_set def
+R21234:21235 Model <> s':189 var
+R21237:21237 Model <> p:190 var
+R21222:21222 Model <> w:191 var
+R21279:21286 Model <> read_set def
+prf 21327:21347 <> write_keeps_old_reads
+binder 21358:21358 <> s:192
+binder 21360:21360 <> i:193
+binder 21362:21362 <> p:194
+binder 21364:21364 <> w:195
+R21390:21393 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21371:21372 Coq.Lists.List <> In def
+R21377:21384 Model <> read_set def
+R21386:21386 Model <> s:192 var
+R21388:21388 Model <> p:194 var
+R21374:21374 Model <> w:195 var
+R21394:21395 Coq.Lists.List <> In def
+R21400:21407 Model <> read_set def
+R21410:21417 Model <> do_write def
+R21419:21419 Model <> s:192 var
+R21421:21421 Model <> i:193 var
+R21424:21424 Model <> p:194 var
+R21397:21397 Model <> w:195 var
+R21463:21470 Model <> read_set def
+R21479:21487 Coq.Lists.List <> filter_In thm
+R21479:21487 Coq.Lists.List <> filter_In thm
+R21498:21506 Coq.Lists.List <> filter_In thm
+R21498:21506 Coq.Lists.List <> filter_In thm
+R21567:21582 Model <> write_log_subset thm
+R21567:21582 Model <> write_log_subset thm
+prf 21659:21675 <> step_pins_persist
+binder 21686:21686 <> s:196
+binder 21688:21688 <> e:197
+binder 21690:21690 <> p:198
+R21708:21711 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21698:21701 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R21697:21697 Model <> e:197 var
+R21702:21707 Model <> EClose constr
+R21725:21728 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21712:21713 Coq.Lists.List <> In def
+R21718:21721 Model <> pins proj
+R21723:21723 Model <> s:196 var
+R21715:21715 Model <> p:198 var
+R21729:21730 Coq.Lists.List <> In def
+R21735:21738 Model <> pins proj
+R21741:21744 Model <> step def
+R21746:21746 Model <> s:196 var
+R21748:21748 Model <> e:197 var
+R21732:21732 Model <> p:198 var
+R21913:21916 Model <> step def
+R21919:21925 Model <> gc_safe def
+R21938:21947 Model <> fresh_bool def
+R21938:21947 Model <> fresh_bool def
+prf 22057:22074 <> step_preserves_inv
+binder 22085:22085 <> s:199
+binder 22087:22087 <> e:200
+R22095:22098 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22090:22092 Model <> Inv def
+R22094:22094 Model <> s:199 var
+R22099:22101 Model <> Inv def
+R22104:22107 Model <> step def
+R22109:22109 Model <> s:199 var
+R22111:22111 Model <> e:200 var
+R22164:22182 Model <> write_preserves_inv thm
+R22164:22182 Model <> write_preserves_inv thm
+R22206:22223 Model <> beat_preserves_inv thm
+R22206:22223 Model <> beat_preserves_inv thm
+R22249:22266 Model <> open_preserves_inv thm
+R22249:22266 Model <> open_preserves_inv thm
+R22290:22308 Model <> close_preserves_inv thm
+R22290:22308 Model <> close_preserves_inv thm
+R22330:22333 Model <> step def
+R22336:22342 Model <> gc_safe def
+R22355:22364 Model <> fresh_bool def
+R22355:22364 Model <> fresh_bool def
+R22451:22463 Coq.Lists.List <> Forall_forall thm
+R22451:22463 Coq.Lists.List <> Forall_forall thm
+R22485:22493 Coq.Lists.List <> filter_In thm
+R22485:22493 Coq.Lists.List <> filter_In thm
+R22544:22548 Coq.Init.Logic <> proj1 thm
+R22551:22563 Coq.Lists.List <> Forall_forall thm
+R22602:22604 Model <> log proj
+binder 22570:22570 <> v:201
+R22575:22579 Base <> vc_le def
+R22581:22581 Model <> v:201 var
+R22584:22595 Model <> global_clock def
+R22544:22548 Coq.Init.Logic <> proj1 thm
+R22551:22563 Coq.Lists.List <> Forall_forall thm
+R22602:22604 Model <> log proj
+binder 22570:22570 <> v:202
+R22575:22579 Base <> vc_le def
+R22581:22581 Model <> v:202 var
+R22584:22595 Model <> global_clock def
+R22649:22652 Model <> step def
+R22655:22662 Model <> gc_buggy def
+R22735:22747 Coq.Lists.List <> Forall_forall thm
+R22735:22747 Coq.Lists.List <> Forall_forall thm
+R22769:22777 Coq.Lists.List <> filter_In thm
+R22769:22777 Coq.Lists.List <> filter_In thm
+R22824:22828 Coq.Init.Logic <> proj1 thm
+R22831:22843 Coq.Lists.List <> Forall_forall thm
+R22882:22884 Model <> log proj
+binder 22850:22850 <> v:203
+R22855:22859 Base <> vc_le def
+R22861:22861 Model <> v:203 var
+R22864:22875 Model <> global_clock def
+R22824:22828 Coq.Init.Logic <> proj1 thm
+R22831:22843 Coq.Lists.List <> Forall_forall thm
+R22882:22884 Model <> log proj
+binder 22850:22850 <> v:204
+R22855:22859 Base <> vc_le def
+R22861:22861 Model <> v:204 var
+R22864:22875 Model <> global_clock def
+prf 23125:23144 <> trace_reads_not_lost
+binder 23155:23156 <> es:205
+binder 23158:23158 <> s:206
+binder 23160:23161 <> s':207
+R23173:23176 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23168:23170 Model <> Inv def
+R23172:23172 Model <> s:206 var
+R23190:23197 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23179:23181 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23177:23178 Model <> s':207 var
+R23182:23184 Model <> run def
+R23186:23186 Model <> s:206 var
+R23188:23189 Model <> es:205 var
+R23267:23274 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23198:23203 Coq.Lists.List <> Forall ind
+R23265:23266 Model <> es:205 var
+binder 23210:23210 <> e:208
+R23221:23221 Model <> e:208 var
+R23228:23235 Model <> EGCBuggy constr
+R23242:23246 Coq.Init.Logic <> False ind
+R23255:23258 Coq.Init.Logic <> True ind
+binder 23282:23282 <> p:210
+R23298:23307 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23285:23286 Coq.Lists.List <> In def
+R23291:23294 Model <> pins proj
+R23296:23296 Model <> s:206 var
+R23288:23288 Model <> p:210 var
+R23308:23308 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23341:23351 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+binder 23316:23316 <> t:211
+R23326:23329 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23319:23320 Coq.Lists.List <> In def
+R23324:23325 Model <> es:205 var
+R23322:23322 Model <> t:211 var
+R23331:23334 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R23330:23330 Model <> t:211 var
+R23335:23340 Model <> EClose constr
+binder 23359:23359 <> w:212
+R23381:23384 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23362:23363 Coq.Lists.List <> In def
+R23368:23375 Model <> read_set def
+R23377:23377 Model <> s:206 var
+R23379:23379 Model <> p:210 var
+R23365:23365 Model <> w:212 var
+R23385:23386 Coq.Lists.List <> In def
+R23391:23398 Model <> read_set def
+R23400:23401 Model <> s':207 var
+R23403:23403 Model <> p:210 var
+R23388:23388 Model <> w:212 var
+R23595:23598 Model <> step def
+R23595:23598 Model <> step def
+R23626:23628 Model <> Inv def
+R23626:23628 Model <> Inv def
+R23648:23665 Model <> step_preserves_inv thm
+R23648:23665 Model <> step_preserves_inv thm
+R23700:23701 Coq.Lists.List <> In def
+R23706:23713 Model <> read_set def
+R23700:23701 Coq.Lists.List <> In def
+R23706:23713 Model <> read_set def
+R23755:23775 Model <> write_keeps_old_reads thm
+R23755:23775 Model <> write_keeps_old_reads thm
+R23802:23822 Model <> no_delete_keeps_reads thm
+R23802:23822 Model <> no_delete_keeps_reads thm
+R23859:23879 Model <> no_delete_keeps_reads thm
+R23859:23879 Model <> no_delete_keeps_reads thm
+R23935:23940 Model <> EClose constr
+R23943:23951 Coq.Init.Logic <> or_introl constr
+R23953:23959 Coq.Init.Logic <> eq_refl constr
+R23962:23968 Coq.Init.Logic <> eq_refl constr
+R23935:23940 Model <> EClose constr
+R23943:23951 Coq.Init.Logic <> or_introl constr
+R23953:23959 Coq.Init.Logic <> eq_refl constr
+R23962:23968 Coq.Init.Logic <> eq_refl constr
+R24089:24090 Coq.Lists.List <> In def
+R24095:24102 Model <> read_set def
+R24105:24111 Model <> gc_safe def
+R24089:24090 Coq.Lists.List <> In def
+R24095:24102 Model <> read_set def
+R24105:24111 Model <> gc_safe def
+R24138:24159 Model <> gc_safe_keeps_read_set thm
+R24138:24159 Model <> gc_safe_keeps_read_set thm
+R24138:24159 Model <> gc_safe_keeps_read_set thm
+R24232:24233 Coq.Lists.List <> In def
+R24238:24241 Model <> pins proj
+R24232:24233 Coq.Lists.List <> In def
+R24238:24241 Model <> pins proj
+R24261:24277 Model <> step_pins_persist thm
+R24261:24277 Model <> step_pins_persist thm
+R24325:24330 Model <> EClose constr
+R24333:24341 Coq.Init.Logic <> or_introl constr
+R24346:24352 Coq.Init.Logic <> eq_refl constr
+R24325:24330 Model <> EClose constr
+R24333:24341 Coq.Init.Logic <> or_introl constr
+R24346:24352 Coq.Init.Logic <> eq_refl constr
+binder 24416:24416 <> t:213
+binder 24418:24419 <> Ht:214
+R24433:24433 Model <> t:213 var
+R24436:24444 Coq.Init.Logic <> or_intror constr
+R24446:24447 Model <> Ht:214 var
+binder 24416:24416 <> t:215
+binder 24418:24419 <> Ht:216
+R24433:24433 Model <> t:215 var
+R24436:24444 Coq.Init.Logic <> or_intror constr
+R24446:24447 Model <> Ht:216 var
+mod 24617:24630 <> Counterexample
+def 24707:24708 Counterexample c1
+R24713:24716 Model <> mkvc def
+def 24816:24817 Counterexample w2
+R24822:24825 Model <> mkvc def
+def 24896:24897 Counterexample w3
+R24902:24905 Model <> mkvc def
+def 25040:25044 Counterexample s_bug
+R25048:25052 Model <> State rec
+R25064:25069 Model <> clocks proj
+R25064:25069 Model <> clocks proj
+R25064:25069 Model <> clocks proj
+R25161:25164 Model <> acks proj
+R25161:25164 Model <> acks proj
+R25258:25260 Model <> log proj
+R25258:25260 Model <> log proj
+R25286:25289 Model <> pins proj
+R25286:25289 Model <> pins proj
+binder 25078:25078 <> i:217
+R25089:25089 Model <> i:217 var
+R25121:25122 Base <> N0 constr
+R25127:25128 Model Counterexample w3 def
+R25132:25133 Base <> N1 constr
+R25138:25139 Model Counterexample w3 def
+R25143:25144 Base <> N2 constr
+R25149:25150 Model Counterexample c1 def
+binder 25175:25175 <> i:219
+R25186:25186 Model <> i:219 var
+R25218:25219 Base <> N0 constr
+R25224:25225 Model Counterexample w3 def
+R25229:25230 Base <> N1 constr
+R25235:25236 Model Counterexample w3 def
+R25240:25241 Base <> N2 constr
+R25246:25247 Model Counterexample c1 def
+R25268:25268 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25271:25272 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25275:25276 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25279:25279 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25269:25270 Model Counterexample w3 def
+R25273:25274 Model Counterexample w2 def
+R25277:25278 Model Counterexample c1 def
+R25296:25297 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 25319:25328 Counterexample responders
+R25332:25335 Coq.Init.Datatypes <> list ind
+R25337:25340 Base <> Node ind
+R25345:25345 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25348:25349 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25352:25352 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R25346:25347 Base <> N0 constr
+R25350:25351 Base <> N1 constr
+def 25368:25376 Counterexample W_relaxed
+R25380:25381 Base <> VC def
+R25386:25393 Model <> ack_meet def
+R25395:25399 Model Counterexample s_bug def
+R25401:25410 Model Counterexample responders def
+def 25426:25431 Counterexample W_full
+R25438:25439 Base <> VC def
+R25444:25450 Model <> hb_full def
+R25452:25456 Model Counterexample s_bug def
+def 25529:25543 Counterexample freshness_fails
+R25563:25565 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25547:25556 Model <> fresh_bool def
+R25558:25562 Model Counterexample s_bug def
+R25566:25570 Coq.Init.Datatypes <> false constr
+def 25677:25694 Counterexample safe_policy_blocks
+R25711:25713 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25698:25704 Model <> gc_safe def
+R25706:25710 Model Counterexample s_bug def
+R25714:25718 Model Counterexample s_bug def
+def 25837:25846 Counterexample watermarks
+R25872:25875 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25859:25861 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25850:25858 Model Counterexample W_relaxed def
+R25862:25865 Model <> mkvc def
+R25882:25884 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25876:25881 Model Counterexample W_full def
+R25885:25888 Model <> mkvc def
+R25923:25935 Model <> vc_antisym_eq thm
+R25923:25935 Model <> vc_antisym_eq thm
+R25923:25935 Model <> vc_antisym_eq thm
+def 26070:26078 Counterexample w2_active
+R26102:26104 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26082:26091 Base <> vc_le_bool def
+R26093:26094 Model Counterexample w2 def
+R26096:26101 Model Counterexample W_full def
+R26105:26109 Coq.Init.Datatypes <> false constr
+def 26220:26237 Counterexample relaxed_removes_w2
+R26274:26281 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R26267:26269 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26245:26253 Model <> removable def
+R26255:26256 Model Counterexample w2 def
+R26258:26266 Model Counterexample W_relaxed def
+R26270:26273 Coq.Init.Datatypes <> true constr
+R26299:26306 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R26282:26283 Coq.Lists.List <> In def
+R26289:26291 Model <> log proj
+R26293:26297 Model Counterexample s_bug def
+R26285:26286 Model Counterexample w2 def
+R26307:26308 Coq.Init.Logic <> ::type_scope:'~'_x not
+R26309:26310 Coq.Lists.List <> In def
+R26316:26318 Model <> log proj
+R26321:26328 Model <> gc_buggy def
+R26330:26334 Model Counterexample s_bug def
+R26336:26345 Model Counterexample responders def
+R26312:26313 Model Counterexample w2 def
+R26428:26436 Coq.Lists.List <> filter_In thm
+R26428:26436 Coq.Lists.List <> filter_In thm
+def 26715:26730 Counterexample policies_diverge
+R26769:26776 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R26757:26759 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26738:26740 Model <> log proj
+R26743:26749 Model <> gc_safe def
+R26751:26755 Model Counterexample s_bug def
+R26760:26762 Model <> log proj
+R26764:26768 Model Counterexample s_bug def
+R26808:26810 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26777:26779 Model <> log proj
+R26782:26789 Model <> gc_buggy def
+R26791:26795 Model Counterexample s_bug def
+R26797:26806 Model Counterexample responders def
+R26811:26811 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R26814:26814 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R26812:26813 Model Counterexample w3 def
+R26869:26876 Model <> gc_buggy def
+R26895:26903 Model <> effective def
+R26905:26909 Model Counterexample s_bug def
+R26912:26919 Model <> ack_meet def
+R26921:26925 Model Counterexample s_bug def
+R26927:26936 Model Counterexample responders def
+R26895:26903 Model <> effective def
+R26905:26909 Model Counterexample s_bug def
+R26912:26919 Model <> ack_meet def
+R26921:26925 Model Counterexample s_bug def
+R26927:26936 Model Counterexample responders def
+R26961:26963 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26964:26965 Model Counterexample w3 def
+R26961:26963 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26964:26965 Model Counterexample w3 def
+R26983:26995 Model <> vc_antisym_eq thm
+R26983:26995 Model <> vc_antisym_eq thm
+R27084:27097 Model Counterexample <> mod
+mod 27251:27261 <> PinOmission
+def 27278:27278 PinOmission p
+R27284:27287 Model <> mkvc def
+def 27346:27347 PinOmission w1
+R27352:27355 Model <> mkvc def
+def 27377:27378 PinOmission w4
+R27383:27386 Model <> mkvc def
+def 27409:27413 PinOmission s_pin
+R27417:27421 Model <> State rec
+R27433:27438 Model <> clocks proj
+R27433:27438 Model <> clocks proj
+R27433:27438 Model <> clocks proj
+R27460:27463 Model <> acks proj
+R27460:27463 Model <> acks proj
+R27487:27489 Model <> log proj
+R27487:27489 Model <> log proj
+R27511:27514 Model <> pins proj
+R27511:27514 Model <> pins proj
+R27452:27453 Model PinOmission w4 def
+R27479:27480 Model PinOmission w4 def
+R27497:27497 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R27500:27501 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R27504:27504 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R27498:27499 Model PinOmission w4 def
+R27502:27503 Model PinOmission w1 def
+R27521:27521 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R27523:27523 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R27522:27522 Model PinOmission p def
+def 27611:27628 PinOmission safe_keeps_history
+R27663:27670 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R27636:27637 Coq.Lists.List <> In def
+R27643:27645 Model <> log proj
+R27648:27654 Model <> gc_safe def
+R27656:27660 Model PinOmission s_pin def
+R27639:27640 Model PinOmission w1 def
+R27697:27699 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27671:27678 Model <> read_set def
+R27681:27687 Model <> gc_safe def
+R27689:27693 Model PinOmission s_pin def
+R27696:27696 Model PinOmission p def
+R27700:27707 Model <> read_set def
+R27709:27713 Model PinOmission s_pin def
+R27715:27715 Model PinOmission p def
+R27765:27772 Model <> read_set def
+R27775:27781 Model <> gc_safe def
+def 27960:27981 PinOmission buggy_watermark_no_pin
+R27985:27986 Base <> VC def
+R27991:27992 Model PinOmission w4 def
+def 28006:28034 PinOmission omission_deletes_read_version
+R28084:28087 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R28077:28079 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R28042:28050 Model <> removable def
+R28052:28053 Model PinOmission w1 def
+R28055:28076 Model PinOmission buggy_watermark_no_pin def
+R28080:28083 Coq.Init.Datatypes <> true constr
+R28088:28092 Base <> vc_le def
+R28094:28094 Model PinOmission p def
+R28096:28097 Model PinOmission w1 def
+R28191:28201 Model PinOmission <> mod
